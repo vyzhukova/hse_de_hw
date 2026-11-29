@@ -1,0 +1,18 @@
+# Переменные окружения
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данные
+data/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
