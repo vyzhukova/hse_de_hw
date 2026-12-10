@@ -361,11 +361,16 @@ dbt snapshot видит только прежнюю запись.
 | `dds_orders` | dds | incremental (`delete+insert`) | `ref('stg_orders')` |
 | `dds_customers` | dds | incremental (`delete+insert`) | `ref('stg_customers')` |
 | `dds_customer_scd2` | dds | view | `source('dds_snapshots','customers_history')` |
-| `customers_snapshot` | dds | snapshot | `ref('dds_customers')` |
+| `customers_history` | dds | snapshot | `ref('dds_customers')` |
 
 Запуск из DAG: отдельные `BashOperator` на `dbt run --select staging`, `--select dds`,
 `dbt snapshot`, `--select scd2`, `dbt test`. dbt установлен в отдельное окружение
 `/opt/dbt-venv` внутри образа Airflow, чтобы не менять зависимости Airflow.
+
+Версии зафиксированы: `dbt-core==1.11.17` и `dbt-postgres==1.11.0`. Пин обязателен:
+`dbt-postgres` допускает `dbt-core>=1.8`, и без него pip ставит dbt 1.12+ (dbt-oss),
+где postgres-адаптер ещё экспериментальный. Сборка образа проверяет версию
+(`assert v.__version__.startswith('1.11.')`) и печатает `dbt --version`.
 
 Выбор материализаций: staging — `view` (дешёвая типизация поверх накопленных пакетов),
 DDS — `incremental delete+insert` (обновление только изменённых строк),
@@ -482,7 +487,7 @@ hw_2/
   .dockerignore
   docker-compose.yml      # Airflow (LocalExecutor) + 2 PostgreSQL + bootstrap
   Dockerfile              # Airflow 2.9.3 + отдельный venv с dbt
-  requirements.txt        # dbt-postgres (ставится в /opt/dbt-venv)
+  requirements.txt        # dbt-core 1.11.17 + dbt-postgres 1.11.0 (ставятся в /opt/dbt-venv)
   dags/
     dwh_orders_pipeline.py
   src/
@@ -500,7 +505,7 @@ hw_2/
     models/staging/       # stg_orders, stg_customers
     models/dds/           # dds_orders, dds_customers + тесты
     models/scd2/          # dds_customer_scd2
-    snapshots/            # customers_snapshot (SCD2)
+    snapshots/            # customers_history (SCD2)
     tests/                # сингулярные проверки
   sample_data/snapshots/  # фиксированные снимки источника
   scripts/

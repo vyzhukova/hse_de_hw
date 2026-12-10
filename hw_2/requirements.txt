@@ -1,3 +1,8 @@
 # Зависимости, которые ставятся в отдельное окружение /opt/dbt-venv внутри образа Airflow.
 # Сам Airflow берётся из apache/airflow:2.9.3-python3.11 со своими constraints.
-dbt-postgres==1.8.2
+#
+# dbt-core пиним явно: dbt-postgres допускает dbt-core>=1.8, и без пина pip ставит
+# свежий dbt 1.12+ (dbt-oss), где postgres-адаптер ещё экспериментальный.
+# Пара 1.11.x проверена: адаптер postgres поддерживается штатно.
+dbt-core==1.11.17
+dbt-postgres==1.11.0
