@@ -517,7 +517,8 @@ hw_2/
 |---|---|
 | `required variable DWH_PASSWORD is missing a value: set DWH_PASSWORD in .env` | не создан `.env`: `cp .env.example .env` (или `python scripts/gen_env.py`) |
 | DAG в состоянии `import error` | `docker compose exec -T airflow-scheduler airflow dags list-import-errors`; чаще всего не поднялся `PYTHONPATH` или не собрался образ |
-| `dbt: command not found` | образ собран не из `Dockerfile`: `docker compose build --no-cache airflow-scheduler` |
+| `failed to solve: image "hw2-airflow:2.9.3": already exists` | старая версия `docker-compose.yml`, где `build` был у нескольких сервисов. В актуальной версии сборка только у `airflow-webserver`; либо соберите образ отдельно: `docker compose build && docker compose up -d` |
+| `dbt: command not found` | образ собран не из `Dockerfile`: `docker compose build --no-cache airflow-webserver` |
 | `permission denied` при записи в `/opt/airflow/logs` или `dbt/target` (Linux) | в `.env` поставить `AIRFLOW_UID=$(id -u)` |
 | порт `8080` или `5433` занят | изменить маппинг в `docker-compose.yml` |
 | шаг 01 падает на `validate_batch` | не выполнился bootstrap: `docker compose logs dwh-bootstrap`, затем `docker compose up -d dwh-bootstrap` |

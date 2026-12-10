@@ -1,8 +1,8 @@
 ---
 x-airflow-common: &airflow-common
-  build:
-    context: .
-    dockerfile: Dockerfile
+  # Сборка объявлена только у одного сервиса (airflow-webserver):
+  # иначе compose собирает один и тот же тег для init/webserver/scheduler
+  # параллельно и падает с "image ... already exists".
   image: hw2-airflow:2.9.3
   environment: &airflow-common-env
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
@@ -119,6 +119,10 @@ services:
   airflow-webserver:
     <<: *airflow-common
     container_name: hw2-airflow-webserver
+    # единственный владелец сборки образа в проекте
+    build:
+      context: .
+      dockerfile: Dockerfile
     command: webserver
     ports:
       - "8080:8080"
