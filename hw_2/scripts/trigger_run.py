@@ -86,28 +86,37 @@ def wait_for_run(api: AirflowApi, run_id: str, timeout: int, poll: int = 5) -> d
     return api.json("GET", f"/api/v1/dags/{DAG_ID}/dagRuns/{run_id}")
 
 
+def _task_id(instance: dict) -> str:
+    """REST API Airflow отдаёт snake_case (task_id), но подстрахуемся."""
+    return instance.get("task_id") or instance.get("taskId") or "unknown_task"
+
+
 def collect_task_instances(api: AirflowApi, run_id: str) -> list[dict]:
     response = api.json(
         "GET",
         f"/api/v1/dags/{DAG_ID}/dagRuns/{run_id}/taskInstances?limit=200",
     )
     instances = response.get("task_instances", [])
-    return sorted(instances, key=lambda item: (item.get("startDate") or "", item["taskId"]))
+    return sorted(
+        instances,
+        key=lambda item: (item.get("start_date") or item.get("startDate") or "", _task_id(item)),
+    )
 
 
 def save_logs(api: AirflowApi, run_id: str, instances: list[dict], target: Path) -> None:
     target.mkdir(parents=True, exist_ok=True)
     for instance in instances:
-        try_number = instance.get("tryNumber") or 1
+        task_id = _task_id(instance)
+        try_number = instance.get("try_number") or instance.get("tryNumber") or 1
         path = (
             f"/api/v1/dags/{DAG_ID}/dagRuns/{run_id}/taskInstances/"
-            f"{instance['taskId']}/logs/{try_number}"
+            f"{task_id}/logs/{try_number}"
         )
         try:
             log_text = api.call("GET", path, accept="text/plain")
         except RuntimeError as error:
             log_text = f"лог недоступен: {error}"
-        (target / f"{instance['taskId']}.log").write_text(log_text, encoding="utf-8")
+        (target / f"{task_id}.log").write_text(log_text, encoding="utf-8")
 
 
 def main() -> int:
@@ -148,13 +157,13 @@ def main() -> int:
         "dag_run_id": run_id,
         "conf": conf,
         "state": run.get("state"),
-        "start_date": run.get("startDate"),
-        "end_date": run.get("endDate"),
+        "start_date": run.get("start_date") or run.get("startDate"),
+        "end_date": run.get("end_date") or run.get("endDate"),
         "tasks": [
             {
-                "task_id": item["taskId"],
+                "task_id": _task_id(item),
                 "state": item.get("state"),
-                "try_number": item.get("tryNumber"),
+                "try_number": item.get("try_number") or item.get("tryNumber"),
                 "duration": item.get("duration"),
             }
             for item in instances

@@ -138,16 +138,27 @@ def main() -> int:
             if state != expected:
                 failures.append(f"{label}: ожидалось {expected}, получено {state}")
 
-            state_report = run_psql(["-f", "/sql/verify/state_report.sql"])
             target = EVIDENCE / "runs" / label
             target.mkdir(parents=True, exist_ok=True)
+            try:
+                state_report = run_psql(["-f", "/sql/verify/state_report.sql"])
+            except RuntimeError as error:
+                state_report = f"отчёт по слоям недоступен: {error}"
+                print(f"{'':<20}   отчёт по слоям недоступен: {error}")
             (target / "state_report.txt").write_text(state_report, encoding="utf-8")
 
-            summary = run_psql(["-t", "-A", "-F", "|", "-f", "/sql/verify/summary.sql"]).strip()
-            values = [value.strip() for value in summary.split("|")]
-            row = dict(zip(SUMMARY_COLUMNS[2:], values))
+            row = {column: "" for column in SUMMARY_COLUMNS[2:]}
             row["step"] = label
             row["dag_state"] = state
+            try:
+                summary = run_psql(["-t", "-A", "-F", "|", "-f", "/sql/verify/summary.sql"]).strip()
+                values = [value.strip() for value in summary.split("|")]
+                if len(values) == len(SUMMARY_COLUMNS) - 2:
+                    row.update(dict(zip(SUMMARY_COLUMNS[2:], values)))
+                else:
+                    print(f"{'':<20}   неожиданный формат summary: {summary!r}")
+            except RuntimeError as error:
+                print(f"{'':<20}   summary недоступен: {error}")
             rows.append(row)
             print(f"{'':<20}   watermark={row.get('watermark')} dds_orders={row.get('dds_orders')} "
                   f"scd2={row.get('scd2_versions')} quarantine={row.get('quarantine_orders')}")
@@ -157,7 +168,10 @@ def main() -> int:
         writer.writeheader()
         writer.writerows(rows)
 
-    final_report = run_psql(["-f", "/sql/verify/state_report.sql"])
+    try:
+        final_report = run_psql(["-f", "/sql/verify/state_report.sql"])
+    except RuntimeError as error:
+        final_report = f"итоговый отчёт недоступен: {error}"
     (EVIDENCE / "final_state_report.txt").write_text(final_report, encoding="utf-8")
 
     print(f"\nEvidence: {EVIDENCE}")
