@@ -74,17 +74,21 @@ def build_api() -> AirflowApi:
     )
 
 
-def wait_for_dag(api: AirflowApi, timeout: int = 300, poll: int = 5) -> None:
-    """Дождаться, пока планировщик распарсит DAG."""
+def wait_for_dag(api: AirflowApi, timeout: int = 600, poll: int = 5) -> None:
+    """Дождаться, пока webserver поднимется, а планировщик распарсит DAG."""
     deadline = time.time() + timeout
     last_error = ""
+    attempt = 0
     while time.time() < deadline:
+        attempt += 1
         try:
             api.json("GET", f"/api/v1/dags/{DAG_ID}")
             api.json("PATCH", f"/api/v1/dags/{DAG_ID}", {"is_paused": False})
             return
         except RuntimeError as error:  # DAG ещё не распарсен или webserver поднимается
             last_error = str(error)
+            if attempt % 6 == 1:
+                print(f"  ... ждём Airflow и DAG (попытка {attempt}): {last_error[:140]}")
             time.sleep(poll)
     raise RuntimeError(f"DAG {DAG_ID} не появился за {timeout} c. Последняя ошибка: {last_error}")
 

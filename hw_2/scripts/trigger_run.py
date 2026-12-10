@@ -70,6 +70,9 @@ class AirflowApi:
         except urllib.error.HTTPError as error:  # noqa: PERF203 - нужен текст ошибки API
             body = error.read().decode("utf-8", errors="replace")
             raise RuntimeError(f"{method} {path} -> HTTP {error.code}: {body}") from error
+        except (urllib.error.URLError, OSError) as error:
+            # веб-сервер ещё поднимается / соединение оборвалось — вызывающий код повторит запрос
+            raise RuntimeError(f"{method} {path} -> Airflow API недоступен: {error}") from error
 
     def json(self, method: str, path: str, payload: dict | None = None) -> dict:
         body = self.call(method, path, payload)
