@@ -375,8 +375,9 @@ DDS — `incremental delete+insert` (обновление только изме�
 
 ## 11. Запуск
 
-Требования: Docker Desktop / Docker Engine + Compose v2, свободные порты `8080`
-(Airflow) и `5433` (PostgreSQL хранилища).
+Требования: Docker Desktop / Docker Engine + Compose v2, свободный порт `8080`
+(веб-интерфейс Airflow). PostgreSQL хранилища наружу не публикуется — к нему
+подключаемся через `docker compose exec` (см. п. 11.1).
 
 ```bash
 # 1. окружение: пароли и ключ Fernet
@@ -520,7 +521,8 @@ hw_2/
 | `failed to solve: image "hw2-airflow:2.9.3": already exists` | старая версия `docker-compose.yml`, где `build` был у нескольких сервисов. В актуальной версии сборка только у `airflow-webserver`; либо соберите образ отдельно: `docker compose build && docker compose up -d` |
 | `dbt: command not found` | образ собран не из `Dockerfile`: `docker compose build --no-cache airflow-webserver` |
 | `permission denied` при записи в `/opt/airflow/logs` или `dbt/target` (Linux) | в `.env` поставить `AIRFLOW_UID=$(id -u)` |
-| порт `8080` или `5433` занят | изменить маппинг в `docker-compose.yml` |
+| порт `8080` занят | изменить маппинг в `docker-compose.yml` (например, `8081:8080`) |
+| `ports are not available: ... bind: An attempt was made to access a socket in a way forbidden by its access permissions` | порт занят или зарезервирован Windows (часто это PostgreSQL из ДЗ1 на `5433`). Хранилищу host-порт не нужен — маппинг убран; при необходимости раскомментируйте его в `docker-compose.yml` и выберите другой порт |
 | шаг 01 падает на `validate_batch` | не выполнился bootstrap: `docker compose logs dwh-bootstrap`, затем `docker compose up -d dwh-bootstrap` |
 | нужно начать с чистого листа | `docker compose down -v`, затем снова `docker compose up -d` |
 

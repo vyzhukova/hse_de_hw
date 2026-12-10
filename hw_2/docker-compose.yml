@@ -68,8 +68,11 @@ services:
       POSTGRES_PASSWORD: ${DWH_PASSWORD:?set DWH_PASSWORD in .env}
       POSTGRES_DB: dwh
       TZ: UTC
-    ports:
-      - "5433:5432"
+    # Порт наружу не публикуется: Airflow и скрипты работают по внутренней сети
+    # (docker compose exec dwh-db psql ...). Если нужен доступ с хоста (DBeaver),
+    # раскомментируйте строку ниже и выберите свободный порт.
+    # ports:
+    #   - "5544:5432"
     volumes:
       - dwh-data:/var/lib/postgresql/data
       - ./sql:/sql:ro
