@@ -1,0 +1,2633 @@
+{
+  "source": "mock-orders-api",
+  "snapshot_ts": "2024-06-02T12:00:00+00:00",
+  "page_size": 50,
+  "customers": [
+    {
+      "customer_id": "C0001",
+      "full_name": "Customer 001",
+      "email": "customer001@example.com",
+      "city": "Москва",
+      "updated_at": "2023-09-12T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0002",
+      "full_name": "Customer 002",
+      "email": "customer002@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-09-02T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0003",
+      "full_name": "Customer 003",
+      "email": "customer003@example.com",
+      "city": "Владивосток",
+      "updated_at": "2024-06-02T06:00:00+00:00"
+    },
+    {
+      "customer_id": "C0004",
+      "full_name": "Customer 004",
+      "email": "customer004@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2023-09-28T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0005",
+      "full_name": "Customer 005",
+      "email": "customer005@example.com",
+      "city": "Казань",
+      "updated_at": "2024-01-20T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0006",
+      "full_name": "Customer 006",
+      "email": "customer006@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-08-04T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0007",
+      "full_name": "Customer 007",
+      "email": "customer007@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2024-03-24T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0008",
+      "full_name": "Customer 008",
+      "email": "customer008@example.com",
+      "city": "Казань",
+      "updated_at": "2023-10-03T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0009",
+      "full_name": "Customer 009",
+      "email": "customer009@example.com",
+      "city": "Казань",
+      "updated_at": "2023-07-16T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0010",
+      "full_name": "Customer 010",
+      "email": "customer010@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-11-12T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0011",
+      "full_name": "Customer 011",
+      "email": "c0011.new@example.com",
+      "city": "Москва",
+      "updated_at": "2024-06-02T08:00:00+00:00"
+    },
+    {
+      "customer_id": "C0012",
+      "full_name": "Customer 012",
+      "email": "customer012@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-05-07T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0013",
+      "full_name": "Customer 013",
+      "email": "customer013@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-12-26T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0014",
+      "full_name": "Customer 014",
+      "email": "customer014@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2023-08-13T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0015",
+      "full_name": "Customer 015",
+      "email": "customer015@example.com",
+      "city": "Казань",
+      "updated_at": "2023-07-07T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0016",
+      "full_name": "Customer 016",
+      "email": "customer016@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-07-24T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0017",
+      "full_name": "Customer 017",
+      "email": "customer017@example.com",
+      "city": "Москва",
+      "updated_at": "2023-06-03T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0018",
+      "full_name": "Customer 018",
+      "email": "customer018@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-10-26T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0019",
+      "full_name": "Customer 019",
+      "email": "customer019@example.com",
+      "city": "Казань",
+      "updated_at": "2024-04-09T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0020",
+      "full_name": "Customer 020",
+      "email": "customer020@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-07-10T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0021",
+      "full_name": "Customer 021",
+      "email": "customer021@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2024-01-16T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0022",
+      "full_name": "Customer 022",
+      "email": "customer022@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2024-04-07T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0023",
+      "full_name": "Customer 023",
+      "email": "customer023@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-09-02T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0024",
+      "full_name": "Customer 024",
+      "email": "customer024@example.com",
+      "city": "Казань",
+      "updated_at": "2023-11-28T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0025",
+      "full_name": "Customer 025",
+      "email": "customer025@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2024-03-19T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0026",
+      "full_name": "Customer 026",
+      "email": "customer026@example.com",
+      "city": "Казань",
+      "updated_at": "2024-02-22T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0027",
+      "full_name": "Customer 027",
+      "email": "customer027@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2023-06-11T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0028",
+      "full_name": "Customer 028",
+      "email": "customer028@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-11-09T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0029",
+      "full_name": "Customer 029",
+      "email": "customer029@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2024-04-05T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0030",
+      "full_name": "Customer 030",
+      "email": "customer030@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-06-11T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0031",
+      "full_name": "Customer 031",
+      "email": "customer031@example.com",
+      "city": "Казань",
+      "updated_at": "2024-02-18T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0032",
+      "full_name": "Customer 032",
+      "email": "customer032@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-12-10T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0033",
+      "full_name": "Customer 033",
+      "email": "customer033@example.com",
+      "city": "Москва",
+      "updated_at": "2023-12-26T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0034",
+      "full_name": "Customer 034",
+      "email": "customer034@example.com",
+      "city": "Казань",
+      "updated_at": "2023-09-24T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0035",
+      "full_name": "Customer 035",
+      "email": "customer035@example.com",
+      "city": "Москва",
+      "updated_at": "2024-03-30T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0036",
+      "full_name": "Customer 036",
+      "email": "customer036@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2024-01-07T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0037",
+      "full_name": "Customer 037",
+      "email": "customer037@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-06-27T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0038",
+      "full_name": "Customer 038",
+      "email": "customer038@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-09-05T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0039",
+      "full_name": "Customer 039",
+      "email": "customer039@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-08-02T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0040",
+      "full_name": "Customer 040",
+      "email": "customer040@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2023-11-21T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0041",
+      "full_name": "Customer 041",
+      "email": "customer041@example.com",
+      "city": "Москва",
+      "updated_at": "2023-09-27T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0042",
+      "full_name": "Customer 042",
+      "email": "customer042@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2023-08-01T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0043",
+      "full_name": "Customer 043",
+      "email": "customer043@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-12-28T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0044",
+      "full_name": "Customer 044",
+      "email": "customer044@example.com",
+      "city": "Казань",
+      "updated_at": "2023-05-31T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0045",
+      "full_name": "Customer 045",
+      "email": "customer045@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-10-18T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0046",
+      "full_name": "Customer 046",
+      "email": "customer046@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-08-26T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0047",
+      "full_name": "Customer 047",
+      "email": "customer047@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2024-02-02T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0048",
+      "full_name": "Customer 048",
+      "email": "customer048@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2024-03-30T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0049",
+      "full_name": "Customer 049",
+      "email": "customer049@example.com",
+      "city": "Казань",
+      "updated_at": "2023-05-10T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0050",
+      "full_name": "Customer 050",
+      "email": "customer050@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-10-21T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0051",
+      "full_name": "Customer 051",
+      "email": "customer051@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-12-25T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0052",
+      "full_name": "Customer 052",
+      "email": "customer052@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2023-11-09T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0053",
+      "full_name": "Customer 053",
+      "email": "customer053@example.com",
+      "city": "Санкт-Петербург",
+      "updated_at": "2024-01-29T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0054",
+      "full_name": "Customer 054",
+      "email": "customer054@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-08-10T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0055",
+      "full_name": "Customer 055",
+      "email": "customer055@example.com",
+      "city": "Казань",
+      "updated_at": "2024-01-31T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0056",
+      "full_name": "Customer 056",
+      "email": "customer056@example.com",
+      "city": "Нижний Новгород",
+      "updated_at": "2024-01-07T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0057",
+      "full_name": "Customer 057",
+      "email": "customer057@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2023-07-05T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0058",
+      "full_name": "Customer 058",
+      "email": "customer058@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2024-02-19T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0059",
+      "full_name": "Customer 059",
+      "email": "customer059@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-09-08T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0060",
+      "full_name": "Customer 060",
+      "email": "customer060@example.com",
+      "city": "Екатеринбург",
+      "updated_at": "2023-11-19T12:00:00+00:00"
+    },
+    {
+      "customer_id": "C0061",
+      "full_name": "Customer 061",
+      "email": "customer061@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2024-06-02T04:00:00+00:00"
+    },
+    {
+      "customer_id": "C0062",
+      "full_name": "Customer 062",
+      "email": "customer062@example.com",
+      "city": "Новосибирск",
+      "updated_at": "2024-06-02T08:00:00+00:00"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-100001",
+      "customer_id": "C0052",
+      "order_date": "2024-05-01T08:37:00+00:00",
+      "status": "SHIPPED",
+      "amount": 1309.93,
+      "currency": "RUB",
+      "updated_at": "2024-06-02T07:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100002",
+      "customer_id": "C0041",
+      "order_date": "2024-05-15T00:32:00+00:00",
+      "status": "SHIPPED",
+      "amount": 21290.31,
+      "currency": "RUB",
+      "updated_at": "2024-06-02T07:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100003",
+      "customer_id": "C0006",
+      "order_date": "2024-05-30T02:29:00+00:00",
+      "status": "SHIPPED",
+      "amount": 22818.25,
+      "currency": "RUB",
+      "updated_at": "2024-06-02T09:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100004",
+      "customer_id": "C0044",
+      "order_date": "2024-04-26T14:55:00+00:00",
+      "status": "DELIVERED",
+      "amount": 16446.44,
+      "currency": "USD",
+      "updated_at": "2024-04-28T07:55:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100005",
+      "customer_id": "C0058",
+      "order_date": "2024-04-20T23:37:00+00:00",
+      "status": "SHIPPED",
+      "amount": 28713.97,
+      "currency": "RUB",
+      "updated_at": "2024-06-02T09:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100006",
+      "customer_id": "C0014",
+      "order_date": "2024-04-25T19:53:00+00:00",
+      "status": "SHIPPED",
+      "amount": 24585.59,
+      "currency": "EUR",
+      "updated_at": "2024-04-27T02:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100007",
+      "customer_id": "C0034",
+      "order_date": "2024-06-01T00:40:00+00:00",
+      "status": "PAID",
+      "amount": 21257.66,
+      "currency": "RUB",
+      "updated_at": "2024-06-01T02:49:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100008",
+      "customer_id": "C0043",
+      "order_date": "2024-05-25T03:16:00+00:00",
+      "status": "RETURNED",
+      "amount": 13427.38,
+      "currency": "RUB",
+      "updated_at": "2024-05-26T05:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100009",
+      "customer_id": "C0047",
+      "order_date": "2024-04-24T07:24:00+00:00",
+      "status": "CANCELLED",
+      "amount": 36564.88,
+      "currency": "RUB",
+      "updated_at": "2024-04-25T07:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100010",
+      "customer_id": "C0003",
+      "order_date": "2024-05-22T20:49:00+00:00",
+      "status": "RETURNED",
+      "amount": 25293.34,
+      "currency": "RUB",
+      "updated_at": "2024-05-23T03:49:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100011",
+      "customer_id": "C0036",
+      "order_date": "2024-05-21T13:53:00+00:00",
+      "status": "SHIPPED",
+      "amount": 26371.83,
+      "currency": "EUR",
+      "updated_at": "2024-05-22T14:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100012",
+      "customer_id": "C0030",
+      "order_date": "2024-04-29T01:04:00+00:00",
+      "status": "PAID",
+      "amount": 14680.71,
+      "currency": "RUB",
+      "updated_at": "2024-04-30T01:04:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100013",
+      "customer_id": "C0012",
+      "order_date": "2024-05-22T03:24:00+00:00",
+      "status": "DELIVERED",
+      "amount": 9685.89,
+      "currency": "USD",
+      "updated_at": "2024-05-23T07:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100014",
+      "customer_id": "C0019",
+      "order_date": "2024-04-20T01:35:00+00:00",
+      "status": "SHIPPED",
+      "amount": 35122.64,
+      "currency": "RUB",
+      "updated_at": "2024-04-21T13:35:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100015",
+      "customer_id": "C0044",
+      "order_date": "2024-04-29T21:03:00+00:00",
+      "status": "CANCELLED",
+      "amount": 9933.93,
+      "currency": "RUB",
+      "updated_at": "2024-05-01T11:03:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100016",
+      "customer_id": "C0050",
+      "order_date": "2024-04-21T02:07:00+00:00",
+      "status": "SHIPPED",
+      "amount": 26604.77,
+      "currency": "USD",
+      "updated_at": "2024-04-22T20:07:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100017",
+      "customer_id": "C0046",
+      "order_date": "2024-05-28T06:41:00+00:00",
+      "status": "RETURNED",
+      "amount": 26546.71,
+      "currency": "USD",
+      "updated_at": "2024-05-28T17:41:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100018",
+      "customer_id": "C0056",
+      "order_date": "2024-05-27T00:18:00+00:00",
+      "status": "DELIVERED",
+      "amount": 10646.35,
+      "currency": "RUB",
+      "updated_at": "2024-05-28T21:18:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100019",
+      "customer_id": "C0049",
+      "order_date": "2024-05-03T13:22:00+00:00",
+      "status": "DELIVERED",
+      "amount": 23612.12,
+      "currency": "RUB",
+      "updated_at": "2024-05-04T04:22:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100020",
+      "customer_id": "C0031",
+      "order_date": "2024-05-08T10:13:00+00:00",
+      "status": "SHIPPED",
+      "amount": 42467.68,
+      "currency": "EUR",
+      "updated_at": "2024-05-10T10:13:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100021",
+      "customer_id": "C0052",
+      "order_date": "2024-05-13T04:02:00+00:00",
+      "status": "DELIVERED",
+      "amount": 39984.83,
+      "currency": "USD",
+      "updated_at": "2024-05-13T10:02:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100022",
+      "customer_id": "C0056",
+      "order_date": "2024-04-21T16:06:00+00:00",
+      "status": "SHIPPED",
+      "amount": 44201.53,
+      "currency": "RUB",
+      "updated_at": "2024-04-21T20:06:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100023",
+      "customer_id": "C0002",
+      "order_date": "2024-05-11T17:11:00+00:00",
+      "status": "PAID",
+      "amount": 10764.48,
+      "currency": "RUB",
+      "updated_at": "2024-05-12T04:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100024",
+      "customer_id": "C0002",
+      "order_date": "2024-05-10T19:25:00+00:00",
+      "status": "NEW",
+      "amount": 34965.81,
+      "currency": "RUB",
+      "updated_at": "2024-05-12T18:25:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100025",
+      "customer_id": "C0035",
+      "order_date": "2024-04-27T06:10:00+00:00",
+      "status": "CANCELLED",
+      "amount": 36372.23,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T05:10:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100026",
+      "customer_id": "C0003",
+      "order_date": "2024-05-25T00:25:00+00:00",
+      "status": "DELIVERED",
+      "amount": 28703.49,
+      "currency": "EUR",
+      "updated_at": "2024-05-26T14:25:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100027",
+      "customer_id": "C0002",
+      "order_date": "2024-04-21T05:20:00+00:00",
+      "status": "DELIVERED",
+      "amount": 33018.75,
+      "currency": "RUB",
+      "updated_at": "2024-04-22T00:20:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100028",
+      "customer_id": "C0033",
+      "order_date": "2024-05-16T21:28:00+00:00",
+      "status": "PAID",
+      "amount": 38222.81,
+      "currency": "USD",
+      "updated_at": "2024-05-17T18:28:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100029",
+      "customer_id": "C0020",
+      "order_date": "2024-04-24T13:13:00+00:00",
+      "status": "SHIPPED",
+      "amount": 21821.74,
+      "currency": "RUB",
+      "updated_at": "2024-04-25T12:13:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100030",
+      "customer_id": "C0060",
+      "order_date": "2024-05-16T01:22:00+00:00",
+      "status": "PAID",
+      "amount": 980.02,
+      "currency": "USD",
+      "updated_at": "2024-05-18T00:22:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100031",
+      "customer_id": "C0035",
+      "order_date": "2024-05-30T00:05:00+00:00",
+      "status": "SHIPPED",
+      "amount": 19231.2,
+      "currency": "RUB",
+      "updated_at": "2024-05-31T09:05:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100032",
+      "customer_id": "C0043",
+      "order_date": "2024-04-24T19:20:00+00:00",
+      "status": "PAID",
+      "amount": 37042.69,
+      "currency": "RUB",
+      "updated_at": "2024-04-25T13:20:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100033",
+      "customer_id": "C0014",
+      "order_date": "2024-04-29T06:27:00+00:00",
+      "status": "RETURNED",
+      "amount": 10685.08,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T11:27:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100034",
+      "customer_id": "C0024",
+      "order_date": "2024-05-13T05:01:00+00:00",
+      "status": "DELIVERED",
+      "amount": 10573.96,
+      "currency": "RUB",
+      "updated_at": "2024-05-15T01:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100035",
+      "customer_id": "C0059",
+      "order_date": "2024-05-24T18:17:00+00:00",
+      "status": "RETURNED",
+      "amount": 41806.03,
+      "currency": "RUB",
+      "updated_at": "2024-05-24T19:17:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100036",
+      "customer_id": "C0040",
+      "order_date": "2024-05-25T07:43:00+00:00",
+      "status": "CANCELLED",
+      "amount": 43474.94,
+      "currency": "RUB",
+      "updated_at": "2024-05-26T04:43:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100037",
+      "customer_id": "C0017",
+      "order_date": "2024-05-07T02:55:00+00:00",
+      "status": "CANCELLED",
+      "amount": 8146.41,
+      "currency": "RUB",
+      "updated_at": "2024-05-07T23:55:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100038",
+      "customer_id": "C0045",
+      "order_date": "2024-05-13T23:38:00+00:00",
+      "status": "CANCELLED",
+      "amount": 13223.32,
+      "currency": "RUB",
+      "updated_at": "2024-05-14T06:38:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100039",
+      "customer_id": "C0016",
+      "order_date": "2024-04-28T21:10:00+00:00",
+      "status": "DELIVERED",
+      "amount": 26321.62,
+      "currency": "RUB",
+      "updated_at": "2024-04-30T01:10:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100040",
+      "customer_id": "C0032",
+      "order_date": "2024-05-19T01:45:00+00:00",
+      "status": "NEW",
+      "amount": 27114.14,
+      "currency": "EUR",
+      "updated_at": "2024-05-19T17:45:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100041",
+      "customer_id": "C0005",
+      "order_date": "2024-04-30T17:11:00+00:00",
+      "status": "PAID",
+      "amount": 20437.11,
+      "currency": "RUB",
+      "updated_at": "2024-05-02T03:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100042",
+      "customer_id": "C0031",
+      "order_date": "2024-05-24T07:40:00+00:00",
+      "status": "SHIPPED",
+      "amount": 25804.11,
+      "currency": "RUB",
+      "updated_at": "2024-05-26T00:40:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100043",
+      "customer_id": "C0029",
+      "order_date": "2024-05-06T03:22:00+00:00",
+      "status": "PAID",
+      "amount": 38918.77,
+      "currency": "RUB",
+      "updated_at": "2024-05-06T07:22:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100044",
+      "customer_id": "C0049",
+      "order_date": "2024-05-30T02:54:00+00:00",
+      "status": "DELIVERED",
+      "amount": 10541.89,
+      "currency": "USD",
+      "updated_at": "2024-05-30T23:54:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100045",
+      "customer_id": "C0041",
+      "order_date": "2024-05-19T05:49:00+00:00",
+      "status": "CANCELLED",
+      "amount": 25021.86,
+      "currency": "RUB",
+      "updated_at": "2024-05-20T06:49:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100046",
+      "customer_id": "C0059",
+      "order_date": "2024-05-06T22:37:00+00:00",
+      "status": "DELIVERED",
+      "amount": 28625.61,
+      "currency": "RUB",
+      "updated_at": "2024-05-08T15:37:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100047",
+      "customer_id": "C0030",
+      "order_date": "2024-04-24T05:43:00+00:00",
+      "status": "RETURNED",
+      "amount": 42417.5,
+      "currency": "EUR",
+      "updated_at": "2024-04-25T12:43:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100048",
+      "customer_id": "C0021",
+      "order_date": "2024-05-29T03:11:00+00:00",
+      "status": "PAID",
+      "amount": 15685.29,
+      "currency": "RUB",
+      "updated_at": "2024-05-29T10:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100049",
+      "customer_id": "C0027",
+      "order_date": "2024-04-22T08:53:00+00:00",
+      "status": "SHIPPED",
+      "amount": 3537.96,
+      "currency": "RUB",
+      "updated_at": "2024-04-22T23:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100050",
+      "customer_id": "C0037",
+      "order_date": "2024-05-12T08:04:00+00:00",
+      "status": "NEW",
+      "amount": 38778.99,
+      "currency": "RUB",
+      "updated_at": "2024-05-13T06:04:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100051",
+      "customer_id": "C0033",
+      "order_date": "2024-04-22T03:16:00+00:00",
+      "status": "NEW",
+      "amount": 26588.21,
+      "currency": "EUR",
+      "updated_at": "2024-04-23T08:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100052",
+      "customer_id": "C0013",
+      "order_date": "2024-05-24T20:41:00+00:00",
+      "status": "SHIPPED",
+      "amount": 4535.42,
+      "currency": "EUR",
+      "updated_at": "2024-05-26T01:41:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100053",
+      "customer_id": "C0051",
+      "order_date": "2024-05-08T00:11:00+00:00",
+      "status": "PAID",
+      "amount": 17429.89,
+      "currency": "USD",
+      "updated_at": "2024-05-09T09:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100054",
+      "customer_id": "C0034",
+      "order_date": "2024-05-21T04:53:00+00:00",
+      "status": "SHIPPED",
+      "amount": 44229.94,
+      "currency": "RUB",
+      "updated_at": "2024-05-22T04:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100055",
+      "customer_id": "C0031",
+      "order_date": "2024-04-23T05:37:00+00:00",
+      "status": "CANCELLED",
+      "amount": 3464.16,
+      "currency": "RUB",
+      "updated_at": "2024-04-23T13:37:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100056",
+      "customer_id": "C0023",
+      "order_date": "2024-05-27T04:25:00+00:00",
+      "status": "SHIPPED",
+      "amount": 39972.05,
+      "currency": "EUR",
+      "updated_at": "2024-05-27T20:25:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100057",
+      "customer_id": "C0029",
+      "order_date": "2024-04-19T01:18:00+00:00",
+      "status": "DELIVERED",
+      "amount": 39134.03,
+      "currency": "USD",
+      "updated_at": "2024-04-20T09:18:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100058",
+      "customer_id": "C0018",
+      "order_date": "2024-05-29T00:27:00+00:00",
+      "status": "RETURNED",
+      "amount": 43400.19,
+      "currency": "RUB",
+      "updated_at": "2024-05-29T13:27:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100059",
+      "customer_id": "C0020",
+      "order_date": "2024-05-04T12:24:00+00:00",
+      "status": "CANCELLED",
+      "amount": 2706.33,
+      "currency": "RUB",
+      "updated_at": "2024-05-05T11:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100060",
+      "customer_id": "C0009",
+      "order_date": "2024-05-02T02:53:00+00:00",
+      "status": "DELIVERED",
+      "amount": 34181.72,
+      "currency": "RUB",
+      "updated_at": "2024-05-03T19:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100061",
+      "customer_id": "C0019",
+      "order_date": "2024-05-26T13:41:00+00:00",
+      "status": "SHIPPED",
+      "amount": 10494.55,
+      "currency": "EUR",
+      "updated_at": "2024-05-28T00:41:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100062",
+      "customer_id": "C0009",
+      "order_date": "2024-05-23T01:59:00+00:00",
+      "status": "RETURNED",
+      "amount": 14415.84,
+      "currency": "RUB",
+      "updated_at": "2024-05-24T02:59:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100063",
+      "customer_id": "C0035",
+      "order_date": "2024-05-07T22:22:00+00:00",
+      "status": "RETURNED",
+      "amount": 41898.35,
+      "currency": "RUB",
+      "updated_at": "2024-05-08T06:22:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100064",
+      "customer_id": "C0008",
+      "order_date": "2024-04-26T12:19:00+00:00",
+      "status": "SHIPPED",
+      "amount": 6736.69,
+      "currency": "RUB",
+      "updated_at": "2024-04-28T10:19:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100065",
+      "customer_id": "C0056",
+      "order_date": "2024-04-16T12:37:00+00:00",
+      "status": "DELIVERED",
+      "amount": 15751.23,
+      "currency": "EUR",
+      "updated_at": "2024-04-16T14:37:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100066",
+      "customer_id": "C0058",
+      "order_date": "2024-05-28T08:14:00+00:00",
+      "status": "RETURNED",
+      "amount": 33159.98,
+      "currency": "RUB",
+      "updated_at": "2024-05-29T11:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100067",
+      "customer_id": "C0060",
+      "order_date": "2024-05-02T14:37:00+00:00",
+      "status": "RETURNED",
+      "amount": 32394.85,
+      "currency": "RUB",
+      "updated_at": "2024-05-04T11:37:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100068",
+      "customer_id": "C0018",
+      "order_date": "2024-05-24T10:07:00+00:00",
+      "status": "CANCELLED",
+      "amount": 40196.91,
+      "currency": "USD",
+      "updated_at": "2024-05-25T23:07:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100069",
+      "customer_id": "C0055",
+      "order_date": "2024-05-12T05:02:00+00:00",
+      "status": "NEW",
+      "amount": 14008.23,
+      "currency": "RUB",
+      "updated_at": "2024-05-13T09:02:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100070",
+      "customer_id": "C0048",
+      "order_date": "2024-04-29T09:54:00+00:00",
+      "status": "NEW",
+      "amount": 36427.75,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T23:54:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100071",
+      "customer_id": "C0042",
+      "order_date": "2024-05-23T10:00:00+00:00",
+      "status": "NEW",
+      "amount": 33093.02,
+      "currency": "USD",
+      "updated_at": "2024-05-24T03:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100072",
+      "customer_id": "C0026",
+      "order_date": "2024-04-22T12:03:00+00:00",
+      "status": "DELIVERED",
+      "amount": 22570.57,
+      "currency": "RUB",
+      "updated_at": "2024-04-24T02:03:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100073",
+      "customer_id": "C0009",
+      "order_date": "2024-05-26T13:21:00+00:00",
+      "status": "NEW",
+      "amount": 26226.28,
+      "currency": "USD",
+      "updated_at": "2024-05-28T08:21:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100074",
+      "customer_id": "C0020",
+      "order_date": "2024-05-29T22:26:00+00:00",
+      "status": "NEW",
+      "amount": 15716.94,
+      "currency": "RUB",
+      "updated_at": "2024-05-31T00:26:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100075",
+      "customer_id": "C0024",
+      "order_date": "2024-05-10T17:19:00+00:00",
+      "status": "PAID",
+      "amount": 41565.11,
+      "currency": "EUR",
+      "updated_at": "2024-05-12T07:19:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100076",
+      "customer_id": "C0043",
+      "order_date": "2024-05-15T09:56:00+00:00",
+      "status": "DELIVERED",
+      "amount": 8901.25,
+      "currency": "RUB",
+      "updated_at": "2024-05-15T17:56:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100077",
+      "customer_id": "C0042",
+      "order_date": "2024-05-11T13:23:00+00:00",
+      "status": "DELIVERED",
+      "amount": 2869.81,
+      "currency": "RUB",
+      "updated_at": "2024-05-12T11:23:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100078",
+      "customer_id": "C0035",
+      "order_date": "2024-05-23T23:41:00+00:00",
+      "status": "RETURNED",
+      "amount": 44966.84,
+      "currency": "RUB",
+      "updated_at": "2024-05-24T22:41:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100079",
+      "customer_id": "C0060",
+      "order_date": "2024-05-31T18:11:00+00:00",
+      "status": "CANCELLED",
+      "amount": 15939.43,
+      "currency": "EUR",
+      "updated_at": "2024-06-01T10:58:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100080",
+      "customer_id": "C0035",
+      "order_date": "2024-05-17T23:40:00+00:00",
+      "status": "CANCELLED",
+      "amount": 38780.42,
+      "currency": "RUB",
+      "updated_at": "2024-05-19T09:40:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100081",
+      "customer_id": "C0036",
+      "order_date": "2024-04-19T20:51:00+00:00",
+      "status": "RETURNED",
+      "amount": 18383.88,
+      "currency": "RUB",
+      "updated_at": "2024-04-20T07:51:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100082",
+      "customer_id": "C0012",
+      "order_date": "2024-04-25T15:38:00+00:00",
+      "status": "DELIVERED",
+      "amount": 27786.12,
+      "currency": "RUB",
+      "updated_at": "2024-04-27T06:38:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100083",
+      "customer_id": "C0005",
+      "order_date": "2024-05-21T23:03:00+00:00",
+      "status": "DELIVERED",
+      "amount": 17461.14,
+      "currency": "RUB",
+      "updated_at": "2024-05-23T01:03:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100084",
+      "customer_id": "C0045",
+      "order_date": "2024-04-16T20:12:00+00:00",
+      "status": "DELIVERED",
+      "amount": 20342.82,
+      "currency": "EUR",
+      "updated_at": "2024-04-17T10:12:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100085",
+      "customer_id": "C0008",
+      "order_date": "2024-04-22T23:06:00+00:00",
+      "status": "DELIVERED",
+      "amount": 4247.21,
+      "currency": "RUB",
+      "updated_at": "2024-04-24T15:06:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100086",
+      "customer_id": "C0004",
+      "order_date": "2024-05-20T23:11:00+00:00",
+      "status": "RETURNED",
+      "amount": 30374.31,
+      "currency": "USD",
+      "updated_at": "2024-05-22T14:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100087",
+      "customer_id": "C0053",
+      "order_date": "2024-04-28T23:53:00+00:00",
+      "status": "NEW",
+      "amount": 28124.94,
+      "currency": "RUB",
+      "updated_at": "2024-04-30T14:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100088",
+      "customer_id": "C0011",
+      "order_date": "2024-04-17T09:00:00+00:00",
+      "status": "RETURNED",
+      "amount": 37114.28,
+      "currency": "RUB",
+      "updated_at": "2024-04-18T10:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100089",
+      "customer_id": "C0045",
+      "order_date": "2024-05-10T06:45:00+00:00",
+      "status": "SHIPPED",
+      "amount": 6435.35,
+      "currency": "RUB",
+      "updated_at": "2024-05-11T04:45:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100090",
+      "customer_id": "C0036",
+      "order_date": "2024-05-15T15:24:00+00:00",
+      "status": "CANCELLED",
+      "amount": 5423.38,
+      "currency": "RUB",
+      "updated_at": "2024-05-17T09:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100091",
+      "customer_id": "C0058",
+      "order_date": "2024-05-31T00:03:00+00:00",
+      "status": "RETURNED",
+      "amount": 32244.6,
+      "currency": "RUB",
+      "updated_at": "2024-05-31T11:03:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100092",
+      "customer_id": "C0041",
+      "order_date": "2024-05-23T15:19:00+00:00",
+      "status": "PAID",
+      "amount": 39570.36,
+      "currency": "RUB",
+      "updated_at": "2024-05-24T06:19:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100093",
+      "customer_id": "C0052",
+      "order_date": "2024-05-30T00:06:00+00:00",
+      "status": "PAID",
+      "amount": 34269.54,
+      "currency": "USD",
+      "updated_at": "2024-05-30T06:06:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100094",
+      "customer_id": "C0019",
+      "order_date": "2024-05-16T05:43:00+00:00",
+      "status": "PAID",
+      "amount": 36100.85,
+      "currency": "RUB",
+      "updated_at": "2024-05-16T06:43:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100095",
+      "customer_id": "C0015",
+      "order_date": "2024-04-28T19:51:00+00:00",
+      "status": "PAID",
+      "amount": 36466.69,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T05:51:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100096",
+      "customer_id": "C0014",
+      "order_date": "2024-05-04T00:51:00+00:00",
+      "status": "NEW",
+      "amount": 42223.69,
+      "currency": "USD",
+      "updated_at": "2024-05-04T18:51:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100097",
+      "customer_id": "C0028",
+      "order_date": "2024-05-09T22:53:00+00:00",
+      "status": "SHIPPED",
+      "amount": 25994.02,
+      "currency": "RUB",
+      "updated_at": "2024-05-10T00:53:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100098",
+      "customer_id": "C0058",
+      "order_date": "2024-04-20T07:11:00+00:00",
+      "status": "DELIVERED",
+      "amount": 12698.07,
+      "currency": "RUB",
+      "updated_at": "2024-04-21T11:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100099",
+      "customer_id": "C0004",
+      "order_date": "2024-04-19T23:59:00+00:00",
+      "status": "NEW",
+      "amount": 30461.32,
+      "currency": "EUR",
+      "updated_at": "2024-04-20T19:59:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100100",
+      "customer_id": "C0011",
+      "order_date": "2024-05-27T08:51:00+00:00",
+      "status": "SHIPPED",
+      "amount": 34526.28,
+      "currency": "RUB",
+      "updated_at": "2024-05-27T12:51:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100101",
+      "customer_id": "C0038",
+      "order_date": "2024-05-15T09:35:00+00:00",
+      "status": "PAID",
+      "amount": 28445.26,
+      "currency": "RUB",
+      "updated_at": "2024-05-16T00:35:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100102",
+      "customer_id": "C0020",
+      "order_date": "2024-04-22T22:22:00+00:00",
+      "status": "SHIPPED",
+      "amount": 40210.26,
+      "currency": "RUB",
+      "updated_at": "2024-04-23T18:22:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100103",
+      "customer_id": "C0039",
+      "order_date": "2024-04-30T04:43:00+00:00",
+      "status": "PAID",
+      "amount": 18853.05,
+      "currency": "RUB",
+      "updated_at": "2024-04-30T19:43:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100104",
+      "customer_id": "C0038",
+      "order_date": "2024-05-26T20:26:00+00:00",
+      "status": "SHIPPED",
+      "amount": 433.12,
+      "currency": "RUB",
+      "updated_at": "2024-05-28T11:26:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100105",
+      "customer_id": "C0049",
+      "order_date": "2024-05-16T18:14:00+00:00",
+      "status": "RETURNED",
+      "amount": 41290.69,
+      "currency": "RUB",
+      "updated_at": "2024-05-17T11:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100106",
+      "customer_id": "C0013",
+      "order_date": "2024-05-14T23:28:00+00:00",
+      "status": "RETURNED",
+      "amount": 31014.84,
+      "currency": "EUR",
+      "updated_at": "2024-05-15T06:28:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100107",
+      "customer_id": "C0042",
+      "order_date": "2024-05-05T01:59:00+00:00",
+      "status": "CANCELLED",
+      "amount": 17352.21,
+      "currency": "RUB",
+      "updated_at": "2024-05-06T10:59:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100108",
+      "customer_id": "C0005",
+      "order_date": "2024-04-21T06:12:00+00:00",
+      "status": "NEW",
+      "amount": 34375.36,
+      "currency": "EUR",
+      "updated_at": "2024-04-22T00:12:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100109",
+      "customer_id": "C0040",
+      "order_date": "2024-05-27T14:56:00+00:00",
+      "status": "SHIPPED",
+      "amount": 23420.39,
+      "currency": "RUB",
+      "updated_at": "2024-05-28T22:56:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100110",
+      "customer_id": "C0012",
+      "order_date": "2024-05-27T02:52:00+00:00",
+      "status": "NEW",
+      "amount": 21097.95,
+      "currency": "RUB",
+      "updated_at": "2024-05-28T00:52:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100111",
+      "customer_id": "C0034",
+      "order_date": "2024-05-13T05:01:00+00:00",
+      "status": "PAID",
+      "amount": 27789.89,
+      "currency": "RUB",
+      "updated_at": "2024-05-14T23:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100112",
+      "customer_id": "C0030",
+      "order_date": "2024-05-05T15:12:00+00:00",
+      "status": "CANCELLED",
+      "amount": 777.38,
+      "currency": "EUR",
+      "updated_at": "2024-05-06T11:12:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100113",
+      "customer_id": "C0029",
+      "order_date": "2024-05-11T02:39:00+00:00",
+      "status": "RETURNED",
+      "amount": 35010.06,
+      "currency": "RUB",
+      "updated_at": "2024-05-12T10:39:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100114",
+      "customer_id": "C0031",
+      "order_date": "2024-05-23T10:30:00+00:00",
+      "status": "PAID",
+      "amount": 769.95,
+      "currency": "EUR",
+      "updated_at": "2024-05-24T02:30:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100115",
+      "customer_id": "C0013",
+      "order_date": "2024-05-14T14:52:00+00:00",
+      "status": "PAID",
+      "amount": 26966.72,
+      "currency": "RUB",
+      "updated_at": "2024-05-16T13:52:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100116",
+      "customer_id": "C0018",
+      "order_date": "2024-05-14T17:12:00+00:00",
+      "status": "CANCELLED",
+      "amount": 24029.32,
+      "currency": "RUB",
+      "updated_at": "2024-05-15T02:12:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100117",
+      "customer_id": "C0022",
+      "order_date": "2024-05-13T03:32:00+00:00",
+      "status": "RETURNED",
+      "amount": 19605.73,
+      "currency": "RUB",
+      "updated_at": "2024-05-13T05:32:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100118",
+      "customer_id": "C0059",
+      "order_date": "2024-05-28T07:25:00+00:00",
+      "status": "RETURNED",
+      "amount": 28341.79,
+      "currency": "RUB",
+      "updated_at": "2024-05-29T23:25:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100119",
+      "customer_id": "C0012",
+      "order_date": "2024-05-24T14:34:00+00:00",
+      "status": "PAID",
+      "amount": 9309.81,
+      "currency": "RUB",
+      "updated_at": "2024-05-25T20:34:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100120",
+      "customer_id": "C0039",
+      "order_date": "2024-04-27T13:25:00+00:00",
+      "status": "PAID",
+      "amount": 27722.29,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T04:25:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100121",
+      "customer_id": "C0006",
+      "order_date": "2024-05-23T03:01:00+00:00",
+      "status": "PAID",
+      "amount": 10632.07,
+      "currency": "EUR",
+      "updated_at": "2024-05-23T16:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100122",
+      "customer_id": "C0043",
+      "order_date": "2024-05-12T22:28:00+00:00",
+      "status": "RETURNED",
+      "amount": 33807.14,
+      "currency": "RUB",
+      "updated_at": "2024-05-14T11:28:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100123",
+      "customer_id": "C0021",
+      "order_date": "2024-05-25T09:16:00+00:00",
+      "status": "NEW",
+      "amount": 3631.05,
+      "currency": "EUR",
+      "updated_at": "2024-05-25T17:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100124",
+      "customer_id": "C0016",
+      "order_date": "2024-04-20T18:38:00+00:00",
+      "status": "DELIVERED",
+      "amount": 12420.19,
+      "currency": "RUB",
+      "updated_at": "2024-04-21T19:38:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100125",
+      "customer_id": "C0009",
+      "order_date": "2024-05-26T04:39:00+00:00",
+      "status": "PAID",
+      "amount": 8638.88,
+      "currency": "RUB",
+      "updated_at": "2024-05-27T10:39:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100126",
+      "customer_id": "C0028",
+      "order_date": "2024-05-14T05:11:00+00:00",
+      "status": "CANCELLED",
+      "amount": 3439.14,
+      "currency": "RUB",
+      "updated_at": "2024-05-15T17:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100127",
+      "customer_id": "C0032",
+      "order_date": "2024-05-29T20:37:00+00:00",
+      "status": "RETURNED",
+      "amount": 44265.34,
+      "currency": "RUB",
+      "updated_at": "2024-05-30T17:37:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100128",
+      "customer_id": "C0053",
+      "order_date": "2024-05-13T14:20:00+00:00",
+      "status": "DELIVERED",
+      "amount": 27070.66,
+      "currency": "RUB",
+      "updated_at": "2024-05-13T21:20:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100129",
+      "customer_id": "C0007",
+      "order_date": "2024-05-27T04:46:00+00:00",
+      "status": "RETURNED",
+      "amount": 2545.64,
+      "currency": "RUB",
+      "updated_at": "2024-05-27T08:46:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100130",
+      "customer_id": "C0016",
+      "order_date": "2024-05-16T16:05:00+00:00",
+      "status": "DELIVERED",
+      "amount": 19759.27,
+      "currency": "RUB",
+      "updated_at": "2024-05-17T18:05:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100131",
+      "customer_id": "C0031",
+      "order_date": "2024-04-26T09:07:00+00:00",
+      "status": "CANCELLED",
+      "amount": 13541.86,
+      "currency": "RUB",
+      "updated_at": "2024-04-27T23:07:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100132",
+      "customer_id": "C0028",
+      "order_date": "2024-04-28T16:54:00+00:00",
+      "status": "SHIPPED",
+      "amount": 27842.19,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T12:54:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100133",
+      "customer_id": "C0019",
+      "order_date": "2024-05-17T21:08:00+00:00",
+      "status": "SHIPPED",
+      "amount": 9105.2,
+      "currency": "RUB",
+      "updated_at": "2024-05-18T01:08:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100134",
+      "customer_id": "C0035",
+      "order_date": "2024-04-22T07:11:00+00:00",
+      "status": "CANCELLED",
+      "amount": 21438.33,
+      "currency": "RUB",
+      "updated_at": "2024-04-24T02:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100135",
+      "customer_id": "C0019",
+      "order_date": "2024-05-10T17:08:00+00:00",
+      "status": "CANCELLED",
+      "amount": 44854.78,
+      "currency": "RUB",
+      "updated_at": "2024-05-12T06:08:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100136",
+      "customer_id": "C0048",
+      "order_date": "2024-05-18T18:11:00+00:00",
+      "status": "SHIPPED",
+      "amount": 30255.82,
+      "currency": "RUB",
+      "updated_at": "2024-05-19T16:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100137",
+      "customer_id": "C0026",
+      "order_date": "2024-05-25T23:14:00+00:00",
+      "status": "SHIPPED",
+      "amount": 34818.0,
+      "currency": "USD",
+      "updated_at": "2024-05-27T00:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100138",
+      "customer_id": "C0007",
+      "order_date": "2024-05-09T18:01:00+00:00",
+      "status": "SHIPPED",
+      "amount": 31176.75,
+      "currency": "RUB",
+      "updated_at": "2024-05-10T02:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100139",
+      "customer_id": "C0012",
+      "order_date": "2024-05-06T06:48:00+00:00",
+      "status": "SHIPPED",
+      "amount": 16223.77,
+      "currency": "RUB",
+      "updated_at": "2024-05-07T05:48:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100140",
+      "customer_id": "C0006",
+      "order_date": "2024-05-06T23:06:00+00:00",
+      "status": "DELIVERED",
+      "amount": 1435.43,
+      "currency": "RUB",
+      "updated_at": "2024-05-08T02:06:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100141",
+      "customer_id": "C0043",
+      "order_date": "2024-05-03T10:24:00+00:00",
+      "status": "RETURNED",
+      "amount": 7007.33,
+      "currency": "RUB",
+      "updated_at": "2024-05-04T21:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100142",
+      "customer_id": "C0059",
+      "order_date": "2024-05-04T23:54:00+00:00",
+      "status": "DELIVERED",
+      "amount": 16530.46,
+      "currency": "RUB",
+      "updated_at": "2024-05-06T02:54:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100143",
+      "customer_id": "C0058",
+      "order_date": "2024-05-15T09:59:00+00:00",
+      "status": "RETURNED",
+      "amount": 29524.38,
+      "currency": "EUR",
+      "updated_at": "2024-05-16T21:59:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100144",
+      "customer_id": "C0036",
+      "order_date": "2024-04-19T10:56:00+00:00",
+      "status": "CANCELLED",
+      "amount": 16739.93,
+      "currency": "RUB",
+      "updated_at": "2024-04-19T17:56:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100145",
+      "customer_id": "C0037",
+      "order_date": "2024-05-05T21:11:00+00:00",
+      "status": "NEW",
+      "amount": 37463.74,
+      "currency": "RUB",
+      "updated_at": "2024-05-06T17:11:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100146",
+      "customer_id": "C0008",
+      "order_date": "2024-05-25T22:16:00+00:00",
+      "status": "PAID",
+      "amount": 15219.82,
+      "currency": "RUB",
+      "updated_at": "2024-05-27T10:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100147",
+      "customer_id": "C0024",
+      "order_date": "2024-05-09T06:24:00+00:00",
+      "status": "SHIPPED",
+      "amount": 1457.68,
+      "currency": "RUB",
+      "updated_at": "2024-05-10T01:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100148",
+      "customer_id": "C0007",
+      "order_date": "2024-05-02T22:47:00+00:00",
+      "status": "CANCELLED",
+      "amount": 8499.84,
+      "currency": "RUB",
+      "updated_at": "2024-05-03T11:47:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100149",
+      "customer_id": "C0021",
+      "order_date": "2024-05-24T19:59:00+00:00",
+      "status": "DELIVERED",
+      "amount": 37856.98,
+      "currency": "RUB",
+      "updated_at": "2024-05-26T13:59:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100150",
+      "customer_id": "C0033",
+      "order_date": "2024-04-29T20:32:00+00:00",
+      "status": "DELIVERED",
+      "amount": 27891.99,
+      "currency": "USD",
+      "updated_at": "2024-04-30T09:32:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100151",
+      "customer_id": "C0012",
+      "order_date": "2024-04-19T12:05:00+00:00",
+      "status": "NEW",
+      "amount": 32895.71,
+      "currency": "RUB",
+      "updated_at": "2024-04-20T00:05:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100152",
+      "customer_id": "C0051",
+      "order_date": "2024-04-22T02:26:00+00:00",
+      "status": "NEW",
+      "amount": 41978.3,
+      "currency": "RUB",
+      "updated_at": "2024-04-23T06:26:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100153",
+      "customer_id": "C0021",
+      "order_date": "2024-05-16T19:52:00+00:00",
+      "status": "RETURNED",
+      "amount": 22671.26,
+      "currency": "RUB",
+      "updated_at": "2024-05-18T15:52:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100154",
+      "customer_id": "C0004",
+      "order_date": "2024-05-23T11:00:00+00:00",
+      "status": "SHIPPED",
+      "amount": 42170.89,
+      "currency": "RUB",
+      "updated_at": "2024-05-24T04:00:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100155",
+      "customer_id": "C0019",
+      "order_date": "2024-04-23T10:07:00+00:00",
+      "status": "NEW",
+      "amount": 32856.07,
+      "currency": "USD",
+      "updated_at": "2024-04-23T14:07:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100156",
+      "customer_id": "C0022",
+      "order_date": "2024-04-19T17:40:00+00:00",
+      "status": "DELIVERED",
+      "amount": 44311.88,
+      "currency": "RUB",
+      "updated_at": "2024-04-21T09:40:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100157",
+      "customer_id": "C0021",
+      "order_date": "2024-04-18T20:56:00+00:00",
+      "status": "DELIVERED",
+      "amount": 33134.36,
+      "currency": "RUB",
+      "updated_at": "2024-04-19T02:56:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100158",
+      "customer_id": "C0052",
+      "order_date": "2024-05-19T22:08:00+00:00",
+      "status": "PAID",
+      "amount": 6947.92,
+      "currency": "EUR",
+      "updated_at": "2024-05-20T12:08:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100159",
+      "customer_id": "C0020",
+      "order_date": "2024-05-21T05:27:00+00:00",
+      "status": "SHIPPED",
+      "amount": 9194.46,
+      "currency": "RUB",
+      "updated_at": "2024-05-23T01:27:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100160",
+      "customer_id": "C0059",
+      "order_date": "2024-05-22T00:50:00+00:00",
+      "status": "NEW",
+      "amount": 15063.71,
+      "currency": "RUB",
+      "updated_at": "2024-05-22T06:50:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100161",
+      "customer_id": "C0059",
+      "order_date": "2024-04-19T17:32:00+00:00",
+      "status": "DELIVERED",
+      "amount": 16298.53,
+      "currency": "RUB",
+      "updated_at": "2024-04-20T22:32:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100162",
+      "customer_id": "C0015",
+      "order_date": "2024-04-21T16:45:00+00:00",
+      "status": "PAID",
+      "amount": 25833.86,
+      "currency": "RUB",
+      "updated_at": "2024-04-23T04:45:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100163",
+      "customer_id": "C0044",
+      "order_date": "2024-04-26T08:16:00+00:00",
+      "status": "DELIVERED",
+      "amount": 36225.55,
+      "currency": "EUR",
+      "updated_at": "2024-04-28T01:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100164",
+      "customer_id": "C0010",
+      "order_date": "2024-05-24T21:47:00+00:00",
+      "status": "RETURNED",
+      "amount": 17298.0,
+      "currency": "RUB",
+      "updated_at": "2024-05-25T06:47:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100165",
+      "customer_id": "C0034",
+      "order_date": "2024-05-09T22:14:00+00:00",
+      "status": "RETURNED",
+      "amount": 38682.9,
+      "currency": "RUB",
+      "updated_at": "2024-05-10T00:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100166",
+      "customer_id": "C0001",
+      "order_date": "2024-05-30T03:36:00+00:00",
+      "status": "PAID",
+      "amount": 10690.97,
+      "currency": "RUB",
+      "updated_at": "2024-06-01T03:36:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100167",
+      "customer_id": "C0043",
+      "order_date": "2024-05-27T15:20:00+00:00",
+      "status": "SHIPPED",
+      "amount": 9878.42,
+      "currency": "USD",
+      "updated_at": "2024-05-28T21:20:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100168",
+      "customer_id": "C0041",
+      "order_date": "2024-04-17T13:23:00+00:00",
+      "status": "PAID",
+      "amount": 15950.71,
+      "currency": "RUB",
+      "updated_at": "2024-04-18T21:23:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100169",
+      "customer_id": "C0019",
+      "order_date": "2024-04-18T15:49:00+00:00",
+      "status": "SHIPPED",
+      "amount": 33068.08,
+      "currency": "RUB",
+      "updated_at": "2024-04-19T06:49:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100170",
+      "customer_id": "C0034",
+      "order_date": "2024-05-14T14:04:00+00:00",
+      "status": "DELIVERED",
+      "amount": 14802.72,
+      "currency": "EUR",
+      "updated_at": "2024-05-15T12:04:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100171",
+      "customer_id": "C0027",
+      "order_date": "2024-04-30T23:15:00+00:00",
+      "status": "NEW",
+      "amount": 6893.35,
+      "currency": "RUB",
+      "updated_at": "2024-05-01T12:15:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100172",
+      "customer_id": "C0016",
+      "order_date": "2024-05-01T05:52:00+00:00",
+      "status": "PAID",
+      "amount": 4951.85,
+      "currency": "RUB",
+      "updated_at": "2024-05-01T08:52:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100173",
+      "customer_id": "C0029",
+      "order_date": "2024-05-30T15:22:00+00:00",
+      "status": "DELIVERED",
+      "amount": 36143.38,
+      "currency": "RUB",
+      "updated_at": "2024-06-01T08:37:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100174",
+      "customer_id": "C0058",
+      "order_date": "2024-04-30T17:10:00+00:00",
+      "status": "NEW",
+      "amount": 39892.44,
+      "currency": "RUB",
+      "updated_at": "2024-05-02T08:10:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100175",
+      "customer_id": "C0018",
+      "order_date": "2024-05-09T16:31:00+00:00",
+      "status": "NEW",
+      "amount": 5812.49,
+      "currency": "RUB",
+      "updated_at": "2024-05-09T22:31:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100176",
+      "customer_id": "C0022",
+      "order_date": "2024-05-24T00:34:00+00:00",
+      "status": "PAID",
+      "amount": 23218.1,
+      "currency": "RUB",
+      "updated_at": "2024-05-25T13:34:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100177",
+      "customer_id": "C0041",
+      "order_date": "2024-04-27T22:01:00+00:00",
+      "status": "RETURNED",
+      "amount": 24646.33,
+      "currency": "RUB",
+      "updated_at": "2024-04-29T13:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100178",
+      "customer_id": "C0060",
+      "order_date": "2024-04-25T19:33:00+00:00",
+      "status": "CANCELLED",
+      "amount": 12687.14,
+      "currency": "RUB",
+      "updated_at": "2024-04-27T04:33:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100179",
+      "customer_id": "C0048",
+      "order_date": "2024-04-21T13:16:00+00:00",
+      "status": "NEW",
+      "amount": 22909.71,
+      "currency": "RUB",
+      "updated_at": "2024-04-21T18:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100180",
+      "customer_id": "C0058",
+      "order_date": "2024-05-25T09:38:00+00:00",
+      "status": "PAID",
+      "amount": 26760.44,
+      "currency": "RUB",
+      "updated_at": "2024-05-26T08:38:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100181",
+      "customer_id": "C0040",
+      "order_date": "2024-05-04T04:28:00+00:00",
+      "status": "CANCELLED",
+      "amount": 16748.89,
+      "currency": "RUB",
+      "updated_at": "2024-05-04T16:28:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100182",
+      "customer_id": "C0021",
+      "order_date": "2024-05-30T02:24:00+00:00",
+      "status": "NEW",
+      "amount": 30778.26,
+      "currency": "USD",
+      "updated_at": "2024-05-30T09:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100183",
+      "customer_id": "C0002",
+      "order_date": "2024-05-01T02:52:00+00:00",
+      "status": "PAID",
+      "amount": 35261.04,
+      "currency": "RUB",
+      "updated_at": "2024-05-02T04:52:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100184",
+      "customer_id": "C0013",
+      "order_date": "2024-05-20T01:30:00+00:00",
+      "status": "RETURNED",
+      "amount": 19806.35,
+      "currency": "USD",
+      "updated_at": "2024-05-21T03:30:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100185",
+      "customer_id": "C0042",
+      "order_date": "2024-05-27T04:03:00+00:00",
+      "status": "NEW",
+      "amount": 34860.37,
+      "currency": "RUB",
+      "updated_at": "2024-05-27T12:03:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100186",
+      "customer_id": "C0023",
+      "order_date": "2024-05-20T17:06:00+00:00",
+      "status": "SHIPPED",
+      "amount": 25282.46,
+      "currency": "RUB",
+      "updated_at": "2024-05-22T14:06:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100187",
+      "customer_id": "C0024",
+      "order_date": "2024-05-11T06:14:00+00:00",
+      "status": "NEW",
+      "amount": 14252.53,
+      "currency": "RUB",
+      "updated_at": "2024-05-12T15:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100188",
+      "customer_id": "C0029",
+      "order_date": "2024-05-18T22:20:00+00:00",
+      "status": "NEW",
+      "amount": 16250.36,
+      "currency": "USD",
+      "updated_at": "2024-05-20T20:20:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100189",
+      "customer_id": "C0057",
+      "order_date": "2024-05-05T06:41:00+00:00",
+      "status": "DELIVERED",
+      "amount": 18777.07,
+      "currency": "EUR",
+      "updated_at": "2024-05-06T23:41:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100190",
+      "customer_id": "C0022",
+      "order_date": "2024-05-18T06:01:00+00:00",
+      "status": "DELIVERED",
+      "amount": 8991.66,
+      "currency": "RUB",
+      "updated_at": "2024-05-19T04:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100191",
+      "customer_id": "C0024",
+      "order_date": "2024-05-20T09:27:00+00:00",
+      "status": "RETURNED",
+      "amount": 4206.05,
+      "currency": "RUB",
+      "updated_at": "2024-05-20T11:27:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100192",
+      "customer_id": "C0057",
+      "order_date": "2024-05-28T09:32:00+00:00",
+      "status": "SHIPPED",
+      "amount": 35596.77,
+      "currency": "RUB",
+      "updated_at": "2024-05-28T18:32:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100193",
+      "customer_id": "C0036",
+      "order_date": "2024-05-08T09:36:00+00:00",
+      "status": "RETURNED",
+      "amount": 26906.38,
+      "currency": "USD",
+      "updated_at": "2024-05-08T10:36:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100194",
+      "customer_id": "C0002",
+      "order_date": "2024-05-31T22:14:00+00:00",
+      "status": "SHIPPED",
+      "amount": 35591.75,
+      "currency": "USD",
+      "updated_at": "2024-06-01T04:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100195",
+      "customer_id": "C0046",
+      "order_date": "2024-05-15T23:05:00+00:00",
+      "status": "SHIPPED",
+      "amount": 3017.93,
+      "currency": "RUB",
+      "updated_at": "2024-05-17T09:05:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100196",
+      "customer_id": "C0039",
+      "order_date": "2024-05-24T02:14:00+00:00",
+      "status": "PAID",
+      "amount": 4308.92,
+      "currency": "RUB",
+      "updated_at": "2024-05-25T00:14:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100197",
+      "customer_id": "C0003",
+      "order_date": "2024-05-26T09:31:00+00:00",
+      "status": "CANCELLED",
+      "amount": 36664.47,
+      "currency": "USD",
+      "updated_at": "2024-05-26T16:31:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100198",
+      "customer_id": "C0020",
+      "order_date": "2024-04-25T17:19:00+00:00",
+      "status": "NEW",
+      "amount": 3244.41,
+      "currency": "RUB",
+      "updated_at": "2024-04-27T06:19:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100199",
+      "customer_id": "C0055",
+      "order_date": "2024-05-04T19:24:00+00:00",
+      "status": "PAID",
+      "amount": 38595.23,
+      "currency": "RUB",
+      "updated_at": "2024-05-05T07:24:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100200",
+      "customer_id": "C0024",
+      "order_date": "2024-05-12T17:01:00+00:00",
+      "status": "DELIVERED",
+      "amount": 41704.84,
+      "currency": "RUB",
+      "updated_at": "2024-05-14T00:01:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100201",
+      "customer_id": "C0051",
+      "order_date": "2024-05-26T14:16:00+00:00",
+      "status": "SHIPPED",
+      "amount": 40508.56,
+      "currency": "RUB",
+      "updated_at": "2024-05-27T16:16:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100202",
+      "customer_id": "C0038",
+      "order_date": "2024-05-16T02:06:00+00:00",
+      "status": "PAID",
+      "amount": 23680.83,
+      "currency": "RUB",
+      "updated_at": "2024-05-17T16:06:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100203",
+      "customer_id": "C0025",
+      "order_date": "2024-05-05T04:04:00+00:00",
+      "status": "CANCELLED",
+      "amount": 25333.48,
+      "currency": "RUB",
+      "updated_at": "2024-05-06T07:04:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100204",
+      "customer_id": "C0032",
+      "order_date": "2024-05-29T13:32:00+00:00",
+      "status": "RETURNED",
+      "amount": 43267.41,
+      "currency": "RUB",
+      "updated_at": "2024-05-29T20:32:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100205",
+      "customer_id": "C0019",
+      "order_date": "2024-05-18T01:52:00+00:00",
+      "status": "NEW",
+      "amount": 21441.95,
+      "currency": "RUB",
+      "updated_at": "2024-05-18T11:52:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100206",
+      "customer_id": "C0053",
+      "order_date": "2024-04-28T00:43:00+00:00",
+      "status": "DELIVERED",
+      "amount": 3345.73,
+      "currency": "RUB",
+      "updated_at": "2024-04-28T07:43:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100207",
+      "customer_id": "C0044",
+      "order_date": "2024-05-18T06:48:00+00:00",
+      "status": "SHIPPED",
+      "amount": 32870.71,
+      "currency": "RUB",
+      "updated_at": "2024-05-18T10:48:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100208",
+      "customer_id": "C0055",
+      "order_date": "2024-05-29T16:27:00+00:00",
+      "status": "PAID",
+      "amount": 28284.32,
+      "currency": "RUB",
+      "updated_at": "2024-05-31T01:27:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100209",
+      "customer_id": "C0041",
+      "order_date": "2024-04-23T15:41:00+00:00",
+      "status": "RETURNED",
+      "amount": 27280.9,
+      "currency": "RUB",
+      "updated_at": "2024-04-25T15:41:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100210",
+      "customer_id": "C0041",
+      "order_date": "2024-05-19T10:47:00+00:00",
+      "status": "RETURNED",
+      "amount": 30734.57,
+      "currency": "RUB",
+      "updated_at": "2024-05-20T06:47:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100211",
+      "customer_id": "C0052",
+      "order_date": "2024-05-01T14:15:00+00:00",
+      "status": "NEW",
+      "amount": 19068.24,
+      "currency": "RUB",
+      "updated_at": "2024-05-02T04:15:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100212",
+      "customer_id": "C0018",
+      "order_date": "2024-05-16T09:02:00+00:00",
+      "status": "NEW",
+      "amount": 41588.05,
+      "currency": "RUB",
+      "updated_at": "2024-05-17T02:02:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100213",
+      "customer_id": "C0002",
+      "order_date": "2024-05-05T01:19:00+00:00",
+      "status": "SHIPPED",
+      "amount": 36002.85,
+      "currency": "EUR",
+      "updated_at": "2024-05-06T06:19:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100214",
+      "customer_id": "C0027",
+      "order_date": "2024-05-12T06:27:00+00:00",
+      "status": "RETURNED",
+      "amount": 41217.11,
+      "currency": "RUB",
+      "updated_at": "2024-05-14T01:27:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100215",
+      "customer_id": "C0025",
+      "order_date": "2024-05-13T00:54:00+00:00",
+      "status": "NEW",
+      "amount": 29251.74,
+      "currency": "RUB",
+      "updated_at": "2024-05-13T10:54:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100216",
+      "customer_id": "C0038",
+      "order_date": "2024-04-28T02:10:00+00:00",
+      "status": "NEW",
+      "amount": 9681.48,
+      "currency": "EUR",
+      "updated_at": "2024-04-28T19:10:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100217",
+      "customer_id": "C0015",
+      "order_date": "2024-05-24T22:46:00+00:00",
+      "status": "RETURNED",
+      "amount": 16650.49,
+      "currency": "EUR",
+      "updated_at": "2024-05-26T10:46:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100218",
+      "customer_id": "C0023",
+      "order_date": "2024-05-16T03:45:00+00:00",
+      "status": "SHIPPED",
+      "amount": 1391.26,
+      "currency": "USD",
+      "updated_at": "2024-05-18T02:45:00+00:00",
+      "is_deleted": false
+    },
+    {
+      "order_id": "ORD-100219",
+      "customer_id": "C0002",
+      "order_date": "2024-06-02T02:00:00+00:00",
+      "status": "PENDING_REVIEW",
+      "amount": 1990.0,
+      "currency": "RUB",
+      "updated_at": "2024-06-02T03:00:00+00:00",
+      "is_deleted": false
+    }
+  ]
+}

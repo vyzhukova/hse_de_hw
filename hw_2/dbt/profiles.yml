@@ -1,0 +1,14 @@
+dwh:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DBT_HOST', 'localhost') }}"
+      port: "{{ env_var('DBT_PORT', '5432') | int }}"
+      user: "{{ env_var('DBT_USER', 'dwh') }}"
+      pass: "{{ env_var('DBT_PASSWORD', 'dwh_local_dev') }}"
+      dbname: "{{ env_var('DBT_DBNAME', 'dwh') }}"
+      schema: "{{ env_var('DBT_SCHEMA', 'stg') }}"
+      threads: 4
+      keepalives_idle: 0
+      connect_timeout: 10

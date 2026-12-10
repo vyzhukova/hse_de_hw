@@ -1,0 +1,47 @@
+version: 2
+
+models:
+  - name: dds_orders
+    description: >
+      DDS: актуальное состояние заказа, гранулярность — одна строка на order_id.
+      Обновляется инкрементально (merge по order_id с фильтром по хешу строки).
+    columns:
+      - name: order_id
+        description: "Бизнес-ключ заказа"
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Ссылка на клиента (dds.dds_customers)"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dds_customers')
+              field: customer_id
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["NEW", "PAID", "SHIPPED", "DELIVERED", "CANCELLED", "RETURNED"]
+      - name: amount
+        tests:
+          - not_null
+      - name: updated_at
+        tests:
+          - not_null
+
+  - name: dds_customers
+    description: >
+      DDS: актуальное состояние клиента, гранулярность — одна строка на customer_id.
+      Источник для SCD2-истории (dds.customers_history).
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: email
+        tests:
+          - not_null
+      - name: updated_at
+        tests:
+          - not_null

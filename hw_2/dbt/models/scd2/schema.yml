@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: dds_customer_scd2
+    description: >
+      SCD2-версии клиента с интервалами действия и признаком актуальности.
+      Инварианты: не более одной актуальной версии, интервалы не пересекаются.
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+      - name: valid_from
+        tests:
+          - not_null
+      - name: valid_to
+        tests:
+          - not_null
+      - name: is_current
+        tests:
+          - not_null

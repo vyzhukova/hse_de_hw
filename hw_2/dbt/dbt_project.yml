@@ -1,0 +1,30 @@
+name: "dwh_orders"
+version: "1.0.0"
+config-version: 2
+
+profile: "dwh"
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+log-path: "logs"
+clean-targets: ["target", "dbt_packages", "logs"]
+
+require-dbt-version: [">=1.7.0", "<2.0.0"]
+
+models:
+  dwh_orders:
+    +materialized: view
+    staging:
+      +schema: stg
+    dds:
+      +schema: dds
+    scd2:
+      +schema: dds
+
+snapshots:
+  dwh_orders:
+    +target_schema: dds

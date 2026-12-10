@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: stg
+    description: "Слой STG. Строки пакетов источника, прошедшие проверки качества."
+    schema: stg
+    tables:
+      - name: raw_orders_clean
+        description: "Валидированные строки заказов, ключ (snapshot_ts, record_key)"
+      - name: raw_customers_clean
+        description: "Валидированные строки клиентов, ключ (snapshot_ts, record_key)"
+
+  - name: ctl
+    description: "Справочники и служебные таблицы управления загрузкой."
+    schema: ctl
+    tables:
+      - name: ref_order_status
+        description: "Справочник допустимых статусов заказа"
+      - name: ref_currency
+        description: "Справочник допустимых валют"

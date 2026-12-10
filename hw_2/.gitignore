@@ -1,0 +1,39 @@
+# секреты и локальное окружение
+.env
+
+# В корневом .gitignore репозитория есть *.log — evidence с логами задач
+# должен попадать в git, поэтому возвращаем его обратно.
+!evidence/*.log
+!evidence/**/*.log
+
+# Airflow
+logs/*
+!logs/.gitkeep
+airflow.cfg
+airflow.db
+webserver_config.py
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/dbt.log
+dbt/.user.yml
+*.duckdb
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ide / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# docker volumes (если будут созданы локально)
+pgdata/

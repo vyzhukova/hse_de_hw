@@ -1,0 +1,3 @@
+# Зависимости, которые ставятся в отдельное окружение /opt/dbt-venv внутри образа Airflow.
+# Сам Airflow берётся из apache/airflow:2.9.3-python3.11 со своими constraints.
+dbt-postgres==1.8.2

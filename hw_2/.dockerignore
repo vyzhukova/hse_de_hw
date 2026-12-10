@@ -1,0 +1,10 @@
+.git
+.gitignore
+logs
+dbt/target
+dbt/logs
+**/__pycache__
+**/*.pyc
+.env
+evidence
+README.md

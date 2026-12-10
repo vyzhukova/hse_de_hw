@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: dds_snapshots
+    description: "Исторические таблицы dbt snapshot (SCD2)."
+    schema: dds
+    tables:
+      - name: customers_history
+        description: >
+          SCD2-история клиентов: dbt_valid_from / dbt_valid_to / dbt_updated_at.
+          Создаётся задачей dbt_snapshot_customers.
