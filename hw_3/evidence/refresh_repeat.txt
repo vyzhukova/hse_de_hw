@@ -1,0 +1,2 @@
+before count|unique|amount: 238|238|5528679.67
+after  count|unique|amount: 238|238|5528679.67
