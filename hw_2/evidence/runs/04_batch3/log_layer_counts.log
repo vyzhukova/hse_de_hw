@@ -1,0 +1,45 @@
+3f9bc048c66a
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=dwh_orders_pipeline/run_id=hw2__04_batch3__20261212T111953/task_id=log_layer_counts/attempt=1.log
+[2026-12-12T11:20:21.414+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-12T11:20:21.443+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dwh_orders_pipeline.log_layer_counts hw2__04_batch3__20261212T111953 [queued]>
+[2026-12-12T11:20:21.449+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dwh_orders_pipeline.log_layer_counts hw2__04_batch3__20261212T111953 [queued]>
+[2026-12-12T11:20:21.451+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-12-12T11:20:21.463+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): log_layer_counts> on 2026-12-12 11:19:53.750344+00:00
+[2026-12-12T11:20:21.467+0000] {standard_task_runner.py:64} INFO - Started process 558 to run task
+[2026-12-12T11:20:21.469+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'dwh_orders_pipeline', 'log_layer_counts', 'hw2__04_batch3__20261212T111953', '--job-id', '40', '--raw', '--subdir', 'DAGS_FOLDER/dwh_orders_pipeline.py', '--cfg-path', '/tmp/tmp5utz4tqa']
+[2026-12-12T11:20:21.472+0000] {standard_task_runner.py:91} INFO - Job 40: Subtask log_layer_counts
+[2026-12-12T11:20:21.555+0000] {task_command.py:426} INFO - Running <TaskInstance: dwh_orders_pipeline.log_layer_counts hw2__04_batch3__20261212T111953 [running]> on host 3f9bc048c66a
+[2026-12-12T11:20:21.824+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-platform' AIRFLOW_CTX_DAG_ID='dwh_orders_pipeline' AIRFLOW_CTX_TASK_ID='log_layer_counts' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T11:19:53.750344+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2__04_batch3__20261212T111953'
+[2026-12-12T11:20:21.825+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-12T11:20:21.832+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.840+0000] {sql.py:495} INFO - Running statement: select count(*) from stg.raw_orders, parameters: None
+[2026-12-12T11:20:21.843+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.844+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.850+0000] {sql.py:495} INFO - Running statement: select count(*) from stg.raw_orders_clean, parameters: None
+[2026-12-12T11:20:21.852+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.856+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.862+0000] {sql.py:495} INFO - Running statement: select count(*) from stg.raw_customers, parameters: None
+[2026-12-12T11:20:21.864+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.866+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.873+0000] {sql.py:495} INFO - Running statement: select count(*) from stg.quarantine_orders, parameters: None
+[2026-12-12T11:20:21.876+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.878+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.883+0000] {sql.py:495} INFO - Running statement: select count(*) from dds.dds_orders, parameters: None
+[2026-12-12T11:20:21.885+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.887+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.894+0000] {sql.py:495} INFO - Running statement: select count(*) from dds.dds_customers, parameters: None
+[2026-12-12T11:20:21.896+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.898+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.904+0000] {sql.py:495} INFO - Running statement: select count(*) from dds.customers_history, parameters: None
+[2026-12-12T11:20:21.906+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.908+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:20:21.914+0000] {sql.py:495} INFO - Running statement: select count(*) from (select order_id from dds.dds_orders group by 1 having count(*) > 1) dup, parameters: None
+[2026-12-12T11:20:21.916+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-12-12T11:20:21.917+0000] {dwh_orders_pipeline.py:229} INFO - Итог по слоям: {'stg.raw_orders': 653, 'stg.raw_orders_clean': 652, 'stg.raw_customers': 185, 'stg.quarantine_orders': 1, 'dds.dds_orders': 234, 'dds.dds_customers': 63, 'dds.customers_history': 66, 'dds.dds_orders_duplicate_keys': 0}
+[2026-12-12T11:20:21.918+0000] {python.py:237} INFO - Done. Returned value was: {'stg.raw_orders': 653, 'stg.raw_orders_clean': 652, 'stg.raw_customers': 185, 'stg.quarantine_orders': 1, 'dds.dds_orders': 234, 'dds.dds_customers': 63, 'dds.customers_history': 66, 'dds.dds_orders_duplicate_keys': 0}
+[2026-12-12T11:20:21.919+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-12T11:20:21.963+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dwh_orders_pipeline, task_id=log_layer_counts, run_id=hw2__04_batch3__20261212T111953, execution_date=20261212T111953, start_date=20261212T112021, end_date=20261212T112021
+[2026-12-12T11:20:22.005+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-12T11:20:22.028+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T11:20:22.031+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

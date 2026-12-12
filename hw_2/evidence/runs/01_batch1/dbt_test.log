@@ -1,0 +1,73 @@
+3f9bc048c66a
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=dwh_orders_pipeline/run_id=hw2__01_batch1__20261212T111804/task_id=dbt_test/attempt=1.log
+[2026-12-12T11:18:27.346+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-12T11:18:27.376+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dwh_orders_pipeline.dbt_test hw2__01_batch1__20261212T111804 [queued]>
+[2026-12-12T11:18:27.383+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dwh_orders_pipeline.dbt_test hw2__01_batch1__20261212T111804 [queued]>
+[2026-12-12T11:18:27.385+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-12-12T11:18:27.395+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_test> on 2026-12-12 11:18:04.439453+00:00
+[2026-12-12T11:18:27.399+0000] {standard_task_runner.py:64} INFO - Started process 249 to run task
+[2026-12-12T11:18:27.401+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'dwh_orders_pipeline', 'dbt_test', 'hw2__01_batch1__20261212T111804', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/dwh_orders_pipeline.py', '--cfg-path', '/tmp/tmp4l3l23cn']
+[2026-12-12T11:18:27.404+0000] {standard_task_runner.py:91} INFO - Job 9: Subtask dbt_test
+[2026-12-12T11:18:27.458+0000] {task_command.py:426} INFO - Running <TaskInstance: dwh_orders_pipeline.dbt_test hw2__01_batch1__20261212T111804 [running]> on host 3f9bc048c66a
+[2026-12-12T11:18:27.672+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-platform' AIRFLOW_CTX_DAG_ID='dwh_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T11:18:04.439453+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2__01_batch1__20261212T111804'
+[2026-12-12T11:18:27.673+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-12T11:18:27.674+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-12T11:18:27.676+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt-venv/bin/dbt test --profiles-dir /opt/airflow/dbt']
+[2026-12-12T11:18:27.685+0000] {subprocess.py:86} INFO - Output:
+[2026-12-12T11:18:28.802+0000] {subprocess.py:93} INFO - 11:18:28  Running with dbt=1.8.8
+[2026-12-12T11:18:28.964+0000] {subprocess.py:93} INFO - 11:18:28  Registered adapter: postgres=1.8.2
+[2026-12-12T11:18:29.459+0000] {subprocess.py:93} INFO - 11:18:29  Found 5 models, 19 data tests, 1 snapshot, 5 sources, 424 macros
+[2026-12-12T11:18:29.464+0000] {subprocess.py:93} INFO - 11:18:29
+[2026-12-12T11:18:29.572+0000] {subprocess.py:93} INFO - 11:18:29  Concurrency: 4 threads (target='dev')
+[2026-12-12T11:18:29.573+0000] {subprocess.py:93} INFO - 11:18:29
+[2026-12-12T11:18:29.583+0000] {subprocess.py:93} INFO - 11:18:29  1 of 19 START test accepted_values_dds_orders_status__NEW__PAID__SHIPPED__DELIVERED__CANCELLED__RETURNED  [RUN]
+[2026-12-12T11:18:29.584+0000] {subprocess.py:93} INFO - 11:18:29  2 of 19 START test assert_customer_versions_do_not_overlap ..................... [RUN]
+[2026-12-12T11:18:29.586+0000] {subprocess.py:93} INFO - 11:18:29  3 of 19 START test assert_one_current_customer_version ......................... [RUN]
+[2026-12-12T11:18:29.587+0000] {subprocess.py:93} INFO - 11:18:29  4 of 19 START test assert_order_amount_not_negative ............................ [RUN]
+[2026-12-12T11:18:29.696+0000] {subprocess.py:93} INFO - 11:18:29  2 of 19 PASS assert_customer_versions_do_not_overlap ........................... [PASS in 0.11s]
+[2026-12-12T11:18:29.704+0000] {subprocess.py:93} INFO - 11:18:29  3 of 19 PASS assert_one_current_customer_version ............................... [PASS in 0.11s]
+[2026-12-12T11:18:29.710+0000] {subprocess.py:93} INFO - 11:18:29  4 of 19 PASS assert_order_amount_not_negative .................................. [PASS in 0.12s]
+[2026-12-12T11:18:29.711+0000] {subprocess.py:93} INFO - 11:18:29  1 of 19 PASS accepted_values_dds_orders_status__NEW__PAID__SHIPPED__DELIVERED__CANCELLED__RETURNED  [PASS in 0.12s]
+[2026-12-12T11:18:29.713+0000] {subprocess.py:93} INFO - 11:18:29  5 of 19 START test not_null_dds_customer_scd2_customer_id ...................... [RUN]
+[2026-12-12T11:18:29.719+0000] {subprocess.py:93} INFO - 11:18:29  6 of 19 START test not_null_dds_customer_scd2_is_current ....................... [RUN]
+[2026-12-12T11:18:29.724+0000] {subprocess.py:93} INFO - 11:18:29  7 of 19 START test not_null_dds_customer_scd2_valid_from ....................... [RUN]
+[2026-12-12T11:18:29.725+0000] {subprocess.py:93} INFO - 11:18:29  8 of 19 START test not_null_dds_customer_scd2_valid_to ......................... [RUN]
+[2026-12-12T11:18:29.811+0000] {subprocess.py:93} INFO - 11:18:29  5 of 19 PASS not_null_dds_customer_scd2_customer_id ............................ [PASS in 0.09s]
+[2026-12-12T11:18:29.813+0000] {subprocess.py:93} INFO - 11:18:29  6 of 19 PASS not_null_dds_customer_scd2_is_current ............................. [PASS in 0.09s]
+[2026-12-12T11:18:29.825+0000] {subprocess.py:93} INFO - 11:18:29  7 of 19 PASS not_null_dds_customer_scd2_valid_from ............................. [PASS in 0.09s]
+[2026-12-12T11:18:29.828+0000] {subprocess.py:93} INFO - 11:18:29  9 of 19 START test not_null_dds_customers_customer_id .......................... [RUN]
+[2026-12-12T11:18:29.829+0000] {subprocess.py:93} INFO - 11:18:29  10 of 19 START test not_null_dds_customers_email ............................... [RUN]
+[2026-12-12T11:18:29.832+0000] {subprocess.py:93} INFO - 11:18:29  8 of 19 PASS not_null_dds_customer_scd2_valid_to ............................... [PASS in 0.10s]
+[2026-12-12T11:18:29.840+0000] {subprocess.py:93} INFO - 11:18:29  11 of 19 START test not_null_dds_customers_updated_at .......................... [RUN]
+[2026-12-12T11:18:29.850+0000] {subprocess.py:93} INFO - 11:18:29  12 of 19 START test not_null_dds_orders_amount ................................. [RUN]
+[2026-12-12T11:18:29.962+0000] {subprocess.py:93} INFO - 11:18:29  10 of 19 PASS not_null_dds_customers_email ..................................... [PASS in 0.13s]
+[2026-12-12T11:18:29.969+0000] {subprocess.py:93} INFO - 11:18:29  9 of 19 PASS not_null_dds_customers_customer_id ................................ [PASS in 0.13s]
+[2026-12-12T11:18:29.970+0000] {subprocess.py:93} INFO - 11:18:29  11 of 19 PASS not_null_dds_customers_updated_at ................................ [PASS in 0.12s]
+[2026-12-12T11:18:29.976+0000] {subprocess.py:93} INFO - 11:18:29  13 of 19 START test not_null_dds_orders_customer_id ............................ [RUN]
+[2026-12-12T11:18:29.981+0000] {subprocess.py:93} INFO - 11:18:29  12 of 19 PASS not_null_dds_orders_amount ....................................... [PASS in 0.13s]
+[2026-12-12T11:18:29.983+0000] {subprocess.py:93} INFO - 11:18:29  14 of 19 START test not_null_dds_orders_order_id ............................... [RUN]
+[2026-12-12T11:18:29.984+0000] {subprocess.py:93} INFO - 11:18:29  15 of 19 START test not_null_dds_orders_status ................................. [RUN]
+[2026-12-12T11:18:29.997+0000] {subprocess.py:93} INFO - 11:18:29  16 of 19 START test not_null_dds_orders_updated_at ............................. [RUN]
+[2026-12-12T11:18:30.077+0000] {subprocess.py:93} INFO - 11:18:30  13 of 19 PASS not_null_dds_orders_customer_id .................................. [PASS in 0.10s]
+[2026-12-12T11:18:30.078+0000] {subprocess.py:93} INFO - 11:18:30  15 of 19 PASS not_null_dds_orders_status ....................................... [PASS in 0.09s]
+[2026-12-12T11:18:30.079+0000] {subprocess.py:93} INFO - 11:18:30  14 of 19 PASS not_null_dds_orders_order_id ..................................... [PASS in 0.09s]
+[2026-12-12T11:18:30.086+0000] {subprocess.py:93} INFO - 11:18:30  16 of 19 PASS not_null_dds_orders_updated_at ................................... [PASS in 0.08s]
+[2026-12-12T11:18:30.092+0000] {subprocess.py:93} INFO - 11:18:30  17 of 19 START test relationships_dds_orders_customer_id__customer_id__ref_dds_customers_  [RUN]
+[2026-12-12T11:18:30.093+0000] {subprocess.py:93} INFO - 11:18:30  18 of 19 START test unique_dds_customers_customer_id ........................... [RUN]
+[2026-12-12T11:18:30.094+0000] {subprocess.py:93} INFO - 11:18:30  19 of 19 START test unique_dds_orders_order_id ................................. [RUN]
+[2026-12-12T11:18:30.177+0000] {subprocess.py:93} INFO - 11:18:30  19 of 19 PASS unique_dds_orders_order_id ....................................... [PASS in 0.08s]
+[2026-12-12T11:18:30.179+0000] {subprocess.py:93} INFO - 11:18:30  17 of 19 PASS relationships_dds_orders_customer_id__customer_id__ref_dds_customers_  [PASS in 0.08s]
+[2026-12-12T11:18:30.184+0000] {subprocess.py:93} INFO - 11:18:30  18 of 19 PASS unique_dds_customers_customer_id ................................. [PASS in 0.09s]
+[2026-12-12T11:18:30.211+0000] {subprocess.py:93} INFO - 11:18:30
+[2026-12-12T11:18:30.212+0000] {subprocess.py:93} INFO - 11:18:30  Finished running 19 data tests in 0 hours 0 minutes and 0.75 seconds (0.75s).
+[2026-12-12T11:18:30.281+0000] {subprocess.py:93} INFO - 11:18:30
+[2026-12-12T11:18:30.282+0000] {subprocess.py:93} INFO - 11:18:30  Completed successfully
+[2026-12-12T11:18:30.284+0000] {subprocess.py:93} INFO - 11:18:30
+[2026-12-12T11:18:30.285+0000] {subprocess.py:93} INFO - 11:18:30  Done. PASS=19 WARN=0 ERROR=0 SKIP=0 TOTAL=19
+[2026-12-12T11:18:31.073+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-12T11:18:31.074+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-12T11:18:31.106+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dwh_orders_pipeline, task_id=dbt_test, run_id=hw2__01_batch1__20261212T111804, execution_date=20261212T111804, start_date=20261212T111827, end_date=20261212T111831
+[2026-12-12T11:18:31.152+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-12T11:18:31.181+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T11:18:31.185+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

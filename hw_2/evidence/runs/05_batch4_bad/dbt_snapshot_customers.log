@@ -1,0 +1,3 @@
+
+*** Could not read served logs: Invalid URL 'http://:8793/log/dag_id=dwh_orders_pipeline/run_id=hw2__05_batch4_bad__20261212T112026/task_id=dbt_snapshot_customers/attempt=1.log': No host supplied
+

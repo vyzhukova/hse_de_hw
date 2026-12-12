@@ -1,0 +1,72 @@
+{
+  "label": "02_batch2",
+  "dag_run_id": "hw2__02_batch2__20261212T111837",
+  "conf": {
+    "snapshot_ts": "2024-06-02T12:00:00+00:00"
+  },
+  "state": "success",
+  "start_date": "2026-12-12T11:18:37.979504+00:00",
+  "end_date": "2026-12-12T11:19:09.443108+00:00",
+  "tasks": [
+    {
+      "task_id": "resolve_batch",
+      "state": "success",
+      "try_number": 1,
+      "duration": 0.415579
+    },
+    {
+      "task_id": "extract_snapshot",
+      "state": "success",
+      "try_number": 1,
+      "duration": 0.402102
+    },
+    {
+      "task_id": "validate_batch",
+      "state": "success",
+      "try_number": 1,
+      "duration": 0.466374
+    },
+    {
+      "task_id": "dbt_run_staging",
+      "state": "success",
+      "try_number": 1,
+      "duration": 3.877333
+    },
+    {
+      "task_id": "dbt_run_dds",
+      "state": "success",
+      "try_number": 1,
+      "duration": 4.278921
+    },
+    {
+      "task_id": "dbt_snapshot_customers",
+      "state": "success",
+      "try_number": 1,
+      "duration": 3.906123
+    },
+    {
+      "task_id": "dbt_run_scd2_view",
+      "state": "success",
+      "try_number": 1,
+      "duration": 4.201935
+    },
+    {
+      "task_id": "dbt_test",
+      "state": "success",
+      "try_number": 1,
+      "duration": 3.801464
+    },
+    {
+      "task_id": "log_layer_counts",
+      "state": "success",
+      "try_number": 1,
+      "duration": 0.662836
+    },
+    {
+      "task_id": "advance_watermark",
+      "state": "success",
+      "try_number": 1,
+      "duration": 0.462241
+    }
+  ]
+}

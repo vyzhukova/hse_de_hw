@@ -1,0 +1,36 @@
+3f9bc048c66a
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=dwh_orders_pipeline/run_id=hw2__06_batch4_fixed__20261212T112241/task_id=extract_snapshot/attempt=1.log
+[2026-12-12T11:22:42.731+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-12T11:22:42.763+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dwh_orders_pipeline.extract_snapshot hw2__06_batch4_fixed__20261212T112241 [queued]>
+[2026-12-12T11:22:42.775+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dwh_orders_pipeline.extract_snapshot hw2__06_batch4_fixed__20261212T112241 [queued]>
+[2026-12-12T11:22:42.777+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-12-12T11:22:42.787+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): extract_snapshot> on 2026-12-12 11:22:41.136315+00:00
+[2026-12-12T11:22:42.793+0000] {standard_task_runner.py:64} INFO - Started process 627 to run task
+[2026-12-12T11:22:42.795+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'dwh_orders_pipeline', 'extract_snapshot', 'hw2__06_batch4_fixed__20261212T112241', '--job-id', '48', '--raw', '--subdir', 'DAGS_FOLDER/dwh_orders_pipeline.py', '--cfg-path', '/tmp/tmp2p7sp22p']
+[2026-12-12T11:22:42.798+0000] {standard_task_runner.py:91} INFO - Job 48: Subtask extract_snapshot
+[2026-12-12T11:22:42.853+0000] {task_command.py:426} INFO - Running <TaskInstance: dwh_orders_pipeline.extract_snapshot hw2__06_batch4_fixed__20261212T112241 [running]> on host 3f9bc048c66a
+[2026-12-12T11:22:43.091+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-platform' AIRFLOW_CTX_DAG_ID='dwh_orders_pipeline' AIRFLOW_CTX_TASK_ID='extract_snapshot' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T11:22:41.136315+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2__06_batch4_fixed__20261212T112241'
+[2026-12-12T11:22:43.092+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-12T11:22:43.099+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:22:43.107+0000] {sql.py:495} INFO - Running statement: delete from stg.raw_orders where snapshot_ts = %s, parameters: (datetime.datetime(2024, 6, 4, 12, 0, tzinfo=datetime.timezone.utc),)
+[2026-12-12T11:22:43.109+0000] {sql.py:504} INFO - Rows affected: 241
+[2026-12-12T11:22:43.112+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:22:43.119+0000] {sql.py:495} INFO - Running statement: delete from stg.raw_customers where snapshot_ts = %s, parameters: (datetime.datetime(2024, 6, 4, 12, 0, tzinfo=datetime.timezone.utc),)
+[2026-12-12T11:22:43.122+0000] {sql.py:504} INFO - Rows affected: 63
+[2026-12-12T11:22:43.131+0000] {dwh_orders_pipeline.py:165} INFO - страница 1: сущность=customers, строк=50
+[2026-12-12T11:22:43.132+0000] {dwh_orders_pipeline.py:165} INFO - страница 2: сущность=customers, строк=13
+[2026-12-12T11:22:43.134+0000] {dwh_orders_pipeline.py:165} INFO - страница 1: сущность=orders, строк=50
+[2026-12-12T11:22:43.135+0000] {dwh_orders_pipeline.py:165} INFO - страница 2: сущность=orders, строк=50
+[2026-12-12T11:22:43.137+0000] {dwh_orders_pipeline.py:165} INFO - страница 3: сущность=orders, строк=50
+[2026-12-12T11:22:43.138+0000] {dwh_orders_pipeline.py:165} INFO - страница 4: сущность=orders, строк=50
+[2026-12-12T11:22:43.139+0000] {dwh_orders_pipeline.py:165} INFO - страница 5: сущность=orders, строк=39
+[2026-12-12T11:22:43.141+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:22:43.157+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:22:43.168+0000] {dwh_orders_pipeline.py:178} INFO - Выгружено в STG.raw: {'batch_id': 'orders_snapshot__20240604T120000Z', 'snapshot_ts': '2024-06-04T12:00:00+00:00', 'pages': 7, 'orders_loaded': 239, 'customers_loaded': 63}
+[2026-12-12T11:22:43.171+0000] {python.py:237} INFO - Done. Returned value was: {'batch_id': 'orders_snapshot__20240604T120000Z', 'snapshot_ts': '2024-06-04T12:00:00+00:00', 'pages': 7, 'orders_loaded': 239, 'customers_loaded': 63}
+[2026-12-12T11:22:43.172+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-12T11:22:43.210+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dwh_orders_pipeline, task_id=extract_snapshot, run_id=hw2__06_batch4_fixed__20261212T112241, execution_date=20261212T112241, start_date=20261212T112242, end_date=20261212T112243
+[2026-12-12T11:22:43.251+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-12T11:22:43.280+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T11:22:43.284+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

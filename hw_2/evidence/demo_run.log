@@ -1,0 +1,102 @@
+
+==============================================================================
+$ C:\Python311\python.exe C:\Users\Viktoria\hse_de_hw\hw_2\scripts\trigger_run.py --snapshot-ts 2024-06-01T12:00:00+00:00 --label 01_batch1
+==============================================================================
+Запущен DAG dwh_orders_pipeline: dag_run_id=hw2__01_batch1__20261212T111804, conf={'snapshot_ts': '2024-06-01T12:00:00+00:00'}
+Состояние запуска: success
+  resolve_batch                success          попытка=1
+  extract_snapshot             success          попытка=1
+  validate_batch               success          попытка=1
+  dbt_run_staging              success          попытка=1
+  dbt_run_dds                  success          попытка=1
+  dbt_snapshot_customers       success          попытка=1
+  dbt_run_scd2_view            success          попытка=1
+  dbt_test                     success          попытка=1
+  log_layer_counts             success          попытка=1
+  advance_watermark            success          попытка=1
+Evidence: C:\Users\Viktoria\hse_de_hw\hw_2\evidence\runs\01_batch1
+
+==============================================================================
+$ C:\Python311\python.exe C:\Users\Viktoria\hse_de_hw\hw_2\scripts\trigger_run.py --snapshot-ts 2024-06-02T12:00:00+00:00 --label 02_batch2
+==============================================================================
+Запущен DAG dwh_orders_pipeline: dag_run_id=hw2__02_batch2__20261212T111837, conf={'snapshot_ts': '2024-06-02T12:00:00+00:00'}
+Состояние запуска: success
+  resolve_batch                success          попытка=1
+  extract_snapshot             success          попытка=1
+  validate_batch               success          попытка=1
+  dbt_run_staging              success          попытка=1
+  dbt_run_dds                  success          попытка=1
+  dbt_snapshot_customers       success          попытка=1
+  dbt_run_scd2_view            success          попытка=1
+  dbt_test                     success          попытка=1
+  log_layer_counts             success          попытка=1
+  advance_watermark            success          попытка=1
+Evidence: C:\Users\Viktoria\hse_de_hw\hw_2\evidence\runs\02_batch2
+
+==============================================================================
+$ C:\Python311\python.exe C:\Users\Viktoria\hse_de_hw\hw_2\scripts\trigger_run.py --snapshot-ts 2024-06-02T12:00:00+00:00 --label 03_batch2_rerun
+==============================================================================
+Запущен DAG dwh_orders_pipeline: dag_run_id=hw2__03_batch2_rerun__20261212T111915, conf={'snapshot_ts': '2024-06-02T12:00:00+00:00'}
+Состояние запуска: success
+  resolve_batch                success          попытка=1
+  extract_snapshot             success          попытка=1
+  validate_batch               success          попытка=1
+  dbt_run_staging              success          попытка=1
+  dbt_run_dds                  success          попытка=1
+  dbt_snapshot_customers       success          попытка=1
+  dbt_run_scd2_view            success          попытка=1
+  dbt_test                     success          попытка=1
+  log_layer_counts             success          попытка=1
+  advance_watermark            success          попытка=1
+Evidence: C:\Users\Viktoria\hse_de_hw\hw_2\evidence\runs\03_batch2_rerun
+
+==============================================================================
+$ C:\Python311\python.exe C:\Users\Viktoria\hse_de_hw\hw_2\scripts\trigger_run.py --snapshot-ts 2024-06-03T12:00:00+00:00 --label 04_batch3
+==============================================================================
+Запущен DAG dwh_orders_pipeline: dag_run_id=hw2__04_batch3__20261212T111953, conf={'snapshot_ts': '2024-06-03T12:00:00+00:00'}
+Состояние запуска: success
+  resolve_batch                success          попытка=1
+  extract_snapshot             success          попытка=1
+  validate_batch               success          попытка=1
+  dbt_run_staging              success          попытка=1
+  dbt_run_dds                  success          попытка=1
+  dbt_snapshot_customers       success          попытка=1
+  dbt_run_scd2_view            success          попытка=1
+  dbt_test                     success          попытка=1
+  log_layer_counts             success          попытка=1
+  advance_watermark            success          попытка=1
+Evidence: C:\Users\Viktoria\hse_de_hw\hw_2\evidence\runs\04_batch3
+
+==============================================================================
+$ C:\Python311\python.exe C:\Users\Viktoria\hse_de_hw\hw_2\scripts\trigger_run.py --snapshot-ts 2024-06-04T12:00:00+00:00 --source-file snapshot_2024-06-04_bad.json --label 05_batch4_bad
+==============================================================================
+Запущен DAG dwh_orders_pipeline: dag_run_id=hw2__05_batch4_bad__20261212T112026, conf={'snapshot_ts': '2024-06-04T12:00:00+00:00', 'source_file': 'snapshot_2024-06-04_bad.json'}
+Состояние запуска: failed
+  resolve_batch                success          попытка=1
+  extract_snapshot             success          попытка=1
+  validate_batch               failed           попытка=3
+  dbt_run_staging              upstream_failed  попытка=None
+  advance_watermark            upstream_failed  попытка=None
+  dbt_run_dds                  upstream_failed  попытка=None
+  dbt_snapshot_customers       upstream_failed  попытка=None
+  dbt_run_scd2_view            upstream_failed  попытка=None
+  dbt_test                     upstream_failed  попытка=None
+  log_layer_counts             upstream_failed  попытка=None
+Evidence: C:\Users\Viktoria\hse_de_hw\hw_2\evidence\runs\05_batch4_bad
+
+==============================================================================
+$ C:\Python311\python.exe C:\Users\Viktoria\hse_de_hw\hw_2\scripts\trigger_run.py --snapshot-ts 2024-06-04T12:00:00+00:00 --source-file snapshot_2024-06-04_fixed.json --label 06_batch4_fixed
+==============================================================================
+Запущен DAG dwh_orders_pipeline: dag_run_id=hw2__06_batch4_fixed__20261212T112241, conf={'snapshot_ts': '2024-06-04T12:00:00+00:00', 'source_file': 'snapshot_2024-06-04_fixed.json'}
+Состояние запуска: success
+  resolve_batch                success          попытка=1
+  extract_snapshot             success          попытка=1
+  validate_batch               success          попытка=1
+  dbt_run_staging              success          попытка=1
+  dbt_run_dds                  success          попытка=1
+  dbt_snapshot_customers       success          попытка=1
+  dbt_run_scd2_view            success          попытка=1
+  dbt_test                     success          попытка=1
+  log_layer_counts             success          попытка=1
+  advance_watermark            success          попытка=1
+Evidence: C:\Users\Viktoria\hse_de_hw\hw_2\evidence\runs\06_batch4_fixed

@@ -1,38 +1,32 @@
 # ДЗ2. Хранилище и оркестрация пайплайна заказов в Apache Airflow
 
-Учебный проект: пайплайн заказов интернет-магазина в Apache Airflow с двумя слоями
-хранилища (STG -> DDS), инкрементальной загрузкой, SCD2-историей клиентов на dbt,
-проверками качества данных и повторяемым запуском.
+В этом задании я собрала пайплайн заказов и клиентов на Airflow. Данные проходят
+через слои STG и DDS; для преобразований используется dbt. Также добавлены
+проверки качества, повторная обработка пакетов и история изменений клиентов.
 
-- **Основная часть:** DAG, слои, перенос данных, инкремент, повторный запуск,
-  воспроизводимость, проверки качества.
-- **Дополнительно:** SCD2 (dbt snapshot) и dbt-модели с зависимостями и запуском из DAG.
-
-Репозиторий курса: `hw-1/` — первое ДЗ, `hw_2/` — это решение (ДЗ2).
+Первое задание находится в `hw-1/`, это решение — в `hw_2/`.
 
 ---
 
-## 1. Связь с ДЗ1 и обоснование замены
+## 1. Связь с ДЗ1
 
 **ДЗ1:** <https://github.com/vyzhukova/hse_de_hw/tree/main/hw-1> — ETL-пайплайн
 `DummyJSON /products → PostgreSQL` в Jupyter Notebook (pandas + requests + psycopg2),
 схема `etl`, таблица `etl.products` (9 полей + `loaded_at`), загрузка 194 товаров
 через `INSERT ... ON CONFLICT (id) DO UPDATE`, проверка количества и уникальности.
-В разделе «Что дальше» ДЗ1 сам сформулировал следующие шаги: оркестрация в Airflow
-и инкрементальная загрузка. ДЗ2 закрывает именно эти пункты.
-
-Что сохранено и что изменено:
+В ДЗ1 данные загружались из DummyJSON в PostgreSQL одним ноутбуком. Здесь я
+оставила PostgreSQL и Docker, но заменила источник и добавила Airflow и dbt.
+Каталог товаров не менялся между загрузками, поэтому для этого задания я подготовила
+несколько снимков заказов с изменениями и ошибочными записями.
 
 | В ДЗ1 | В ДЗ2 | Почему |
 |---|---|---|
-| DummyJSON `/products`: статичный каталог из 194 товаров, без `updated_at`, без удалений и без истории версий | версионированные снимки заказов (`sample_data/snapshots`, эмуляция постраничного API) | на статичном каталоге невозможно честно показать инкремент, опоздавшие записи, удаления и SCD2 — а это ключевые критерии ДЗ2. Плюс снимки фиксированы в git: прогон воспроизводим без сети |
-| Jupyter Notebook + pandas, один скрипт | Airflow DAG (TaskFlow + BashOperator) и dbt-модели | цель ДЗ2 — декомпозиция, зависимости, повторные попытки и слои |
-| одна таблица `etl.products`, `ON CONFLICT DO UPDATE` | `STG.raw` / `STG.clean` / карантин + `DDS` + SCD2, incremental merge по ключу и хешу `row_hash` | нужны слои, инкрементальная загрузка и проверки качества |
-| Docker Compose с одним PostgreSQL | Airflow (LocalExecutor) + два PostgreSQL + bootstrap | нужен планировщик и отдельная БД хранилища |
+| Источник | DummyJSON `/products` | Снимки заказов в `sample_data/snapshots/` |
+| Загрузка | ноутбук на pandas | DAG Airflow и модели dbt |
+| Хранилище | таблица `etl.products` | слои STG и DDS, таблицы карантина и история клиентов |
+| Docker Compose | один PostgreSQL | Airflow и два PostgreSQL: для метаданных Airflow и данных |
 
-Стек остаётся родственным ДЗ1: PostgreSQL, Docker Compose, psycopg2, Python.
-Данные полностью синтетические (`Customer 001`, `ORD-100001`, `@example.com`),
-персональных данных и секретов в репозитории нет.
+Снимки содержат учебные данные, например `Customer 001` и `ORD-100001`.
 
 ---
 
@@ -49,9 +43,8 @@ GET /customers?snapshot_ts=2024-06-02T12:00:00Z&page=1
 GET /orders?snapshot_ts=2024-06-02T12:00:00Z&page=1
 ```
 
-Каждый снимок — **полный текущий срез** на момент `snapshot_ts` (так работают многие
-корпоративные API: отдают состояние целиком, постранично). В учебном стенде снимки
-лежат файлами в `sample_data/snapshots/` и генерируются детерминированно:
+Каждый снимок — полный срез на момент `snapshot_ts`. В проекте они хранятся
+в `sample_data/snapshots/`; файлы также можно пересоздать генератором:
 
 ```bash
 python src/generate_data.py     # пересоздаст sample_data/snapshots (seed фиксирован)
@@ -200,7 +193,7 @@ DAG: `dags/dwh_orders_pipeline.py`, `dag_id = dwh_orders_pipeline`, распис
 
 ### 6.2 Два разных пакета и повтор
 
-Сценарий (полностью автоматизирован в `scripts/demo.py`, цифры — ожидаемые):
+В `scripts/demo.py` собран сценарий из шести запусков:
 
 | Шаг | Пакет | DDS orders | DDS customers | SCD2 версии | Карантин заказов | Изменено в DDS |
 |---|---|---:|---:|---:|---:|---:|
@@ -319,8 +312,9 @@ python scripts/trigger_run.py --snapshot-ts 2024-06-02T12:00:00+00:00 --label sn
 * **Нарушение:** `snapshot_2024-06-04_bad.json` — 4 строки заказов с критическими
   нарушениями (`order_id_unique_in_batch` ×2, `customer_id_not_null`, `amount_not_negative`).
   Ожидаемый результат: `validate_batch` FAILED, DAG `failed`, в
-  `stg.quarantine_orders` появляются 4 строки, `dds.dds_orders` остаётся 234
-  (пакет не попал в DDS), watermark не сдвигается.
+  карантин этого пакета попадают 4 строки заказов; в общей таблице
+  `stg.quarantine_orders` после шага 05 — 5 строк с учётом одной мягкой проверки
+  из batch 2. `dds.dds_orders` остаётся 234 (пакет не попал в DDS), watermark не сдвигается.
 * **Восстановление:** тот же `snapshot_ts` с исправленным файлом — пакет
   переобрабатывается, карантин по этому пакету очищается, DDS доходит до 239 строк.
 
@@ -365,7 +359,9 @@ dbt snapshot видит только прежнюю запись.
 
 Запуск из DAG: отдельные `BashOperator` на `dbt run --select staging`, `--select dds`,
 `dbt snapshot`, `--select scd2`, `dbt test`. dbt установлен в отдельное окружение
-`/opt/dbt-venv` внутри образа Airflow, чтобы не менять зависимости Airflow.
+`/opt/dbt-venv` внутри образа Airflow, чтобы не менять зависимости Airflow;
+таблица истории называется `dds.customers_history` благодаря `alias='customers_history'`
+в конфигурации snapshot.
 
 Версии зафиксированы: `dbt-core==1.11.17` и `dbt-postgres==1.11.0`. Пин обязателен:
 `dbt-postgres` допускает `dbt-core>=1.8`, и без него pip ставит dbt 1.12+ (dbt-oss),
@@ -456,7 +452,7 @@ docker compose exec -T dwh-db psql -U dwh -d dwh -f /sql/verify/state_report.sql
 
 ---
 
-## 12. Evidence
+## 12. Результаты запусков
 
 | Файл | Что внутри |
 |---|---|
@@ -467,13 +463,9 @@ docker compose exec -T dwh-db psql -U dwh -d dwh -f /sql/verify/state_report.sql
 | `evidence/demo_run.log` | консольный вывод всех запусков |
 | `evidence/final_state_report.txt` | итоговое состояние после сценария |
 
-Скриншоты для сдачи (снимаются в UI после `python scripts/demo.py`):
-
-1. **Graph** DAG `dwh_orders_pipeline` — все задачи `success`.
-2. **Grid** — два запуска `snapshot_2` подряд (`02_batch2`, `03_batch2_rerun`).
-3. Лог `validate_batch` шага 05 — `AirflowException` и список критических правил.
-4. Лог `dbt_run_dds` шага 03 — `0` обновлённых строк при повторе.
-5. `state_report.txt` шага 05 — 4 строки в карантине, DDS не изменился.
+При необходимости тот же прогон можно посмотреть в интерфейсе Airflow на
+`http://localhost:8080`. В папке `evidence/runs/` сохранены логи задач и состояние
+слоёв для каждого запуска.
 
 ---
 
@@ -517,29 +509,8 @@ hw_2/
 
 ---
 
-## 14. Если что-то пошло не так
-
-| Симптом | Причина / решение |
-|---|---|
-| `required variable DWH_PASSWORD is missing a value: set DWH_PASSWORD in .env` | не создан `.env`: `cp .env.example .env` (или `python scripts/gen_env.py`) |
-| DAG в состоянии `import error` | `docker compose exec -T airflow-scheduler airflow dags list-import-errors`; чаще всего не поднялся `PYTHONPATH` или не собрался образ |
-| `failed to solve: image "hw2-airflow:2.9.3": already exists` | старая версия `docker-compose.yml`, где `build` был у нескольких сервисов. В актуальной версии сборка только у `airflow-webserver`; либо соберите образ отдельно: `docker compose build && docker compose up -d` |
-| `dbt: command not found` | образ собран не из `Dockerfile`: `docker compose build --no-cache airflow-webserver` |
-| `permission denied` при записи в `/opt/airflow/logs` или `dbt/target` (Linux) | в `.env` поставить `AIRFLOW_UID=$(id -u)` |
-| порт `8080` занят | изменить маппинг в `docker-compose.yml` (например, `8081:8080`) |
-| `ports are not available: ... bind: An attempt was made to access a socket in a way forbidden by its access permissions` | порт занят или зарезервирован Windows (часто это PostgreSQL из ДЗ1 на `5433`). Хранилищу host-порт не нужен — маппинг убран; при необходимости раскомментируйте его в `docker-compose.yml` и выберите другой порт |
-| шаг 01 падает на `validate_batch` | не выполнился bootstrap: `docker compose logs dwh-bootstrap`, затем `docker compose up -d dwh-bootstrap` |
-| нужно начать с чистого листа | `docker compose down -v`, затем снова `docker compose up -d` |
-
-Логи задач также лежат на диске: `logs/dag_id=dwh_orders_pipeline/...`.
-
-## 15. Ограничения и что дальше
+## 14. Ограничения и что дальше
 
 * Слой витрин (DM/mart) не создаётся — по условию ДЗ2 он не требуется.
-* Airflow запускается в LocalExecutor на одном хосте: для продакшена нужен
-  Celery/Kubernetes executor, внешние секреты (Vault/Secrets Backend) и отдельный
-  пользователь БД только на чтение источника.
-* Намеренно битый пакет оставляет строки в `stg.raw_orders` (сырой слой append-only);
-  это ожидаемо — история сырья не удаляется, а DDS защищён проверками.
-* Дальнейшие шаги (ДЗ3): витрины на dbt (`dm_*`), регулярное расписание, алерты
-  по падению проверок, мониторинг свежести.
+* При неудачной проверке пакет остаётся в `stg.raw_orders`, но не попадает в DDS.
+  После исправления его можно обработать повторно.

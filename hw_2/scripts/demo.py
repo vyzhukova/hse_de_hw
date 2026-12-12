@@ -109,7 +109,9 @@ def run_psql(sql_args: list[str]) -> str:
         "ON_ERROR_STOP=1",
         *sql_args,
     ]
-    result = subprocess.run(command, cwd=REPO_ROOT, capture_output=True, text=True)
+    # psql внутри контейнера отдаёт UTF-8; задаём кодировку явно, чтобы Windows
+    # не превратил русские заголовки в mojibake в сохранённых отчётах.
+    result = subprocess.run(command, cwd=REPO_ROOT, capture_output=True, text=True, encoding="utf-8")
     if result.returncode != 0:
         raise RuntimeError(f"psql завершился с ошибкой: {result.stderr.strip()}")
     return result.stdout

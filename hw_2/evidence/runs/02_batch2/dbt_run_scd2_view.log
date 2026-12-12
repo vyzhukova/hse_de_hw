@@ -1,0 +1,37 @@
+3f9bc048c66a
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=dwh_orders_pipeline/run_id=hw2__02_batch2__20261212T111837/task_id=dbt_run_scd2_view/attempt=1.log
+[2026-12-12T11:18:56.705+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-12T11:18:56.753+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dwh_orders_pipeline.dbt_run_scd2_view hw2__02_batch2__20261212T111837 [queued]>
+[2026-12-12T11:18:56.767+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dwh_orders_pipeline.dbt_run_scd2_view hw2__02_batch2__20261212T111837 [queued]>
+[2026-12-12T11:18:56.769+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-12-12T11:18:56.782+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_run_scd2_view> on 2026-12-12 11:18:37.369888+00:00
+[2026-12-12T11:18:56.788+0000] {standard_task_runner.py:64} INFO - Started process 330 to run task
+[2026-12-12T11:18:56.791+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'dwh_orders_pipeline', 'dbt_run_scd2_view', 'hw2__02_batch2__20261212T111837', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/dwh_orders_pipeline.py', '--cfg-path', '/tmp/tmpx3ywl0me']
+[2026-12-12T11:18:56.793+0000] {standard_task_runner.py:91} INFO - Job 18: Subtask dbt_run_scd2_view
+[2026-12-12T11:18:56.858+0000] {task_command.py:426} INFO - Running <TaskInstance: dwh_orders_pipeline.dbt_run_scd2_view hw2__02_batch2__20261212T111837 [running]> on host 3f9bc048c66a
+[2026-12-12T11:18:57.127+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-platform' AIRFLOW_CTX_DAG_ID='dwh_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_run_scd2_view' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T11:18:37.369888+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2__02_batch2__20261212T111837'
+[2026-12-12T11:18:57.129+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-12T11:18:57.130+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-12T11:18:57.132+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt-venv/bin/dbt run --profiles-dir /opt/airflow/dbt --select scd2']
+[2026-12-12T11:18:57.142+0000] {subprocess.py:86} INFO - Output:
+[2026-12-12T11:18:58.826+0000] {subprocess.py:93} INFO - 11:18:58  Running with dbt=1.8.8
+[2026-12-12T11:18:59.023+0000] {subprocess.py:93} INFO - 11:18:59  Registered adapter: postgres=1.8.2
+[2026-12-12T11:18:59.585+0000] {subprocess.py:93} INFO - 11:18:59  Found 5 models, 19 data tests, 1 snapshot, 5 sources, 424 macros
+[2026-12-12T11:18:59.590+0000] {subprocess.py:93} INFO - 11:18:59
+[2026-12-12T11:18:59.778+0000] {subprocess.py:93} INFO - 11:18:59  Concurrency: 4 threads (target='dev')
+[2026-12-12T11:18:59.779+0000] {subprocess.py:93} INFO - 11:18:59
+[2026-12-12T11:18:59.792+0000] {subprocess.py:93} INFO - 11:18:59  1 of 1 START sql view model dds.dds_customer_scd2 .............................. [RUN]
+[2026-12-12T11:18:59.957+0000] {subprocess.py:93} INFO - 11:18:59  1 of 1 OK created sql view model dds.dds_customer_scd2 ......................... [CREATE VIEW in 0.16s]
+[2026-12-12T11:18:59.987+0000] {subprocess.py:93} INFO - 11:18:59
+[2026-12-12T11:18:59.989+0000] {subprocess.py:93} INFO - 11:18:59  Finished running 1 view model in 0 hours 0 minutes and 0.40 seconds (0.40s).
+[2026-12-12T11:19:00.062+0000] {subprocess.py:93} INFO - 11:19:00
+[2026-12-12T11:19:00.063+0000] {subprocess.py:93} INFO - 11:19:00  Completed successfully
+[2026-12-12T11:19:00.064+0000] {subprocess.py:93} INFO - 11:19:00
+[2026-12-12T11:19:00.068+0000] {subprocess.py:93} INFO - 11:19:00  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[2026-12-12T11:19:00.921+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-12T11:19:00.923+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-12T11:19:00.957+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dwh_orders_pipeline, task_id=dbt_run_scd2_view, run_id=hw2__02_batch2__20261212T111837, execution_date=20261212T111837, start_date=20261212T111856, end_date=20261212T111900
+[2026-12-12T11:19:00.986+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-12T11:19:01.015+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T11:19:01.018+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

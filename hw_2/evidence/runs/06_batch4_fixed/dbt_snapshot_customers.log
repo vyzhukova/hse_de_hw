@@ -1,0 +1,37 @@
+3f9bc048c66a
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=dwh_orders_pipeline/run_id=hw2__06_batch4_fixed__20261212T112241/task_id=dbt_snapshot_customers/attempt=1.log
+[2026-12-12T11:22:53.833+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-12T11:22:53.865+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dwh_orders_pipeline.dbt_snapshot_customers hw2__06_batch4_fixed__20261212T112241 [queued]>
+[2026-12-12T11:22:53.875+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dwh_orders_pipeline.dbt_snapshot_customers hw2__06_batch4_fixed__20261212T112241 [queued]>
+[2026-12-12T11:22:53.877+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-12-12T11:22:53.887+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_snapshot_customers> on 2026-12-12 11:22:41.136315+00:00
+[2026-12-12T11:22:53.891+0000] {standard_task_runner.py:64} INFO - Started process 673 to run task
+[2026-12-12T11:22:53.894+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'dwh_orders_pipeline', 'dbt_snapshot_customers', 'hw2__06_batch4_fixed__20261212T112241', '--job-id', '52', '--raw', '--subdir', 'DAGS_FOLDER/dwh_orders_pipeline.py', '--cfg-path', '/tmp/tmpegbubn5t']
+[2026-12-12T11:22:53.896+0000] {standard_task_runner.py:91} INFO - Job 52: Subtask dbt_snapshot_customers
+[2026-12-12T11:22:53.950+0000] {task_command.py:426} INFO - Running <TaskInstance: dwh_orders_pipeline.dbt_snapshot_customers hw2__06_batch4_fixed__20261212T112241 [running]> on host 3f9bc048c66a
+[2026-12-12T11:22:54.174+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-platform' AIRFLOW_CTX_DAG_ID='dwh_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_snapshot_customers' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T11:22:41.136315+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2__06_batch4_fixed__20261212T112241'
+[2026-12-12T11:22:54.175+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-12T11:22:54.176+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-12-12T11:22:54.178+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt-venv/bin/dbt snapshot --profiles-dir /opt/airflow/dbt']
+[2026-12-12T11:22:54.187+0000] {subprocess.py:86} INFO - Output:
+[2026-12-12T11:22:55.183+0000] {subprocess.py:93} INFO - 11:22:55  Running with dbt=1.8.8
+[2026-12-12T11:22:55.356+0000] {subprocess.py:93} INFO - 11:22:55  Registered adapter: postgres=1.8.2
+[2026-12-12T11:22:55.888+0000] {subprocess.py:93} INFO - 11:22:55  Found 5 models, 19 data tests, 1 snapshot, 5 sources, 424 macros
+[2026-12-12T11:22:55.894+0000] {subprocess.py:93} INFO - 11:22:55
+[2026-12-12T11:22:56.037+0000] {subprocess.py:93} INFO - 11:22:56  Concurrency: 4 threads (target='dev')
+[2026-12-12T11:22:56.039+0000] {subprocess.py:93} INFO - 11:22:56
+[2026-12-12T11:22:56.047+0000] {subprocess.py:93} INFO - 11:22:56  1 of 1 START snapshot dds.customers_history .................................... [RUN]
+[2026-12-12T11:22:56.276+0000] {subprocess.py:93} INFO - 11:22:56  1 of 1 OK snapshotted dds.customers_history .................................... [INSERT 0 0 in 0.22s]
+[2026-12-12T11:22:56.299+0000] {subprocess.py:93} INFO - 11:22:56
+[2026-12-12T11:22:56.300+0000] {subprocess.py:93} INFO - 11:22:56  Finished running 1 snapshot in 0 hours 0 minutes and 0.40 seconds (0.40s).
+[2026-12-12T11:22:56.358+0000] {subprocess.py:93} INFO - 11:22:56
+[2026-12-12T11:22:56.359+0000] {subprocess.py:93} INFO - 11:22:56  Completed successfully
+[2026-12-12T11:22:56.360+0000] {subprocess.py:93} INFO - 11:22:56
+[2026-12-12T11:22:56.361+0000] {subprocess.py:93} INFO - 11:22:56  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 TOTAL=1
+[2026-12-12T11:22:57.152+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-12-12T11:22:57.154+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-12T11:22:57.185+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dwh_orders_pipeline, task_id=dbt_snapshot_customers, run_id=hw2__06_batch4_fixed__20261212T112241, execution_date=20261212T112241, start_date=20261212T112253, end_date=20261212T112257
+[2026-12-12T11:22:57.242+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-12T11:22:57.272+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T11:22:57.275+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

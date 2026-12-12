@@ -76,6 +76,7 @@ services:
     volumes:
       - dwh-data:/var/lib/postgresql/data
       - ./sql:/sql:ro
+      - ../hw_3/sql:/hw3/sql:ro
     healthcheck:
       test: ["CMD", "pg_isready", "-U", "dwh", "-d", "dwh"]
       interval: 5s
@@ -101,6 +102,43 @@ services:
         -f /sql/bootstrap/02_tables.sql
         -f /sql/bootstrap/03_seed_reference.sql
     restart: "no"
+
+  # Витрина ДЗ3. Создаётся после схем/таблиц и доступна BI-контейнеру.
+  hw3-mart-bootstrap:
+    image: postgres:16-alpine
+    container_name: hw3-mart-bootstrap
+    depends_on:
+      dwh-db:
+        condition: service_healthy
+      dwh-bootstrap:
+        condition: service_completed_successfully
+    environment:
+      PGPASSWORD: ${DWH_PASSWORD:?set DWH_PASSWORD in .env}
+    volumes:
+      - ../hw_3/sql:/hw3/sql:ro
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >
+        psql -h dwh-db -U dwh -d dwh -v ON_ERROR_STOP=1
+        -f /hw3/sql/analytics_mart.sql
+    restart: "no"
+
+  hw3-dashboard:
+    build:
+      context: ../hw_3/dashboard
+    container_name: hw3-dashboard
+    environment:
+      DB_HOST: dwh-db
+      DB_PORT: "5432"
+      DB_NAME: dwh
+      DB_USER: dwh
+      DB_PASSWORD: ${DWH_PASSWORD:?set DWH_PASSWORD in .env}
+    ports:
+      - "8501:8501"
+    depends_on:
+      hw3-mart-bootstrap:
+        condition: service_completed_successfully
+    restart: unless-stopped
 
   # --- Airflow --------------------------------------------------------------
   airflow-init:

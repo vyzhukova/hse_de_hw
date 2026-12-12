@@ -1,0 +1,7 @@
+step,dag_state,watermark,stg_raw_orders,stg_clean_orders,dds_orders,dds_order_duplicates,dds_customers,scd2_versions,quarantine_orders,quarantine_customers
+01_batch1,success,2024-06-01 12:00:00+00,200,200,200,0,60,60,0,0
+02_batch2,success,2024-06-02 12:00:00+00,419,418,218,0,62,64,1,0
+03_batch2_rerun,success,2024-06-02 12:00:00+00,419,418,218,0,62,64,1,0
+04_batch3,success,2024-06-03 12:00:00+00,653,652,234,0,63,66,1,1
+05_batch4_bad,failed,2024-06-03 12:00:00+00,894,652,234,0,63,66,5,2
+06_batch4_fixed,success,2024-06-04 12:00:00+00,892,891,239,0,63,66,1,2

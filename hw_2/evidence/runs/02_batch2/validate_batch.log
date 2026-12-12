@@ -1,0 +1,36 @@
+3f9bc048c66a
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=dwh_orders_pipeline/run_id=hw2__02_batch2__20261212T111837/task_id=validate_batch/attempt=1.log
+[2026-12-12T11:18:40.478+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-12-12T11:18:40.512+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dwh_orders_pipeline.validate_batch hw2__02_batch2__20261212T111837 [queued]>
+[2026-12-12T11:18:40.524+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dwh_orders_pipeline.validate_batch hw2__02_batch2__20261212T111837 [queued]>
+[2026-12-12T11:18:40.526+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-12-12T11:18:40.538+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): validate_batch> on 2026-12-12 11:18:37.369888+00:00
+[2026-12-12T11:18:40.543+0000] {standard_task_runner.py:64} INFO - Started process 278 to run task
+[2026-12-12T11:18:40.546+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'dwh_orders_pipeline', 'validate_batch', 'hw2__02_batch2__20261212T111837', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/dwh_orders_pipeline.py', '--cfg-path', '/tmp/tmp7d4l8hj_']
+[2026-12-12T11:18:40.548+0000] {standard_task_runner.py:91} INFO - Job 14: Subtask validate_batch
+[2026-12-12T11:18:40.611+0000] {task_command.py:426} INFO - Running <TaskInstance: dwh_orders_pipeline.validate_batch hw2__02_batch2__20261212T111837 [running]> on host 3f9bc048c66a
+[2026-12-12T11:18:40.855+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-platform' AIRFLOW_CTX_DAG_ID='dwh_orders_pipeline' AIRFLOW_CTX_TASK_ID='validate_batch' AIRFLOW_CTX_EXECUTION_DATE='2026-12-12T11:18:37.369888+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='hw2__02_batch2__20261212T111837'
+[2026-12-12T11:18:40.857+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-12-12T11:18:40.863+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:18:40.870+0000] {sql.py:495} INFO - Running statement: select code from ctl.ref_order_status, parameters: None
+[2026-12-12T11:18:40.872+0000] {sql.py:504} INFO - Rows affected: 6
+[2026-12-12T11:18:40.874+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:18:40.880+0000] {sql.py:495} INFO - Running statement: select code from ctl.ref_currency, parameters: None
+[2026-12-12T11:18:40.882+0000] {sql.py:504} INFO - Rows affected: 3
+[2026-12-12T11:18:40.884+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:18:40.890+0000] {sql.py:495} INFO - Running statement: select source_row_number, record_key, payload, row_hash from stg.raw_orders where snapshot_ts = %s order by source_row_number, parameters: (datetime.datetime(2024, 6, 2, 12, 0, tzinfo=datetime.timezone.utc),)
+[2026-12-12T11:18:40.894+0000] {sql.py:504} INFO - Rows affected: 219
+[2026-12-12T11:18:40.896+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:18:40.903+0000] {sql.py:495} INFO - Running statement: select source_row_number, record_key, payload, row_hash from stg.raw_customers where snapshot_ts = %s order by source_row_number, parameters: (datetime.datetime(2024, 6, 2, 12, 0, tzinfo=datetime.timezone.utc),)
+[2026-12-12T11:18:40.906+0000] {sql.py:504} INFO - Rows affected: 62
+[2026-12-12T11:18:40.908+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:18:40.927+0000] {quality.py:252} INFO - orders: всего=219, clean=218, карантин=1, сработавшие правила={'status_allowed': 1}
+[2026-12-12T11:18:40.930+0000] {base.py:84} INFO - Using connection ID 'dwh_postgres' for task execution.
+[2026-12-12T11:18:40.942+0000] {quality.py:252} INFO - customers: всего=62, clean=62, карантин=0, сработавшие правила={}
+[2026-12-12T11:18:40.944+0000] {python.py:237} INFO - Done. Returned value was: {'batch_id': 'orders_snapshot__20240602T120000Z', 'snapshot_ts': '2024-06-02T12:00:00+00:00', 'orders': {'entity': 'orders', 'total': 219, 'clean': 218, 'quarantined': 1, 'rule_hits': {'status_allowed': 1}, 'critical_rules': []}, 'customers': {'entity': 'customers', 'total': 62, 'clean': 62, 'quarantined': 0, 'rule_hits': {}, 'critical_rules': []}}
+[2026-12-12T11:18:40.945+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-12-12T11:18:40.980+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=dwh_orders_pipeline, task_id=validate_batch, run_id=hw2__02_batch2__20261212T111837, execution_date=20261212T111837, start_date=20261212T111840, end_date=20261212T111840
+[2026-12-12T11:18:41.002+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-12-12T11:18:41.031+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-12T11:18:41.034+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
